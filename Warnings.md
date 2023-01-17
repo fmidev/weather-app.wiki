@@ -1,5 +1,8 @@
 # Warnings
-This view show warnings on a map. Warnings are parsed from CAP-format aka Common Alerting Protocol.
+> This page is for visualization of CAP-warnings which will be used in international version. App version 3.x.x uses different warnings user interface and 
+> it's not defined in this project.
+
+Warnings -view shows warnings on a map. Warnings are parsed from CAP-format aka Common Alerting Protocol.
 
 ## User interface
 UI shows warnings in two sections: map view and text listing.
