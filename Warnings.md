@@ -34,6 +34,8 @@ Warnings -view visualizes warnings on a map. Warnings are parsed from CAP-format
 ## User interface
 UI shows warnings in two sections: map view and text listing.
 
+![images/warnings_fi.png](Image of Warnings UI)
+
 ### General components
 #### Warning selectors
 On the top of the map view there are controls for selecting which warning datasources are shown on map and text list. Datasources are defined in configuration 
