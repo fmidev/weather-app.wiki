@@ -4,33 +4,6 @@
 
 Warnings -view visualizes warnings on a map. Warnings are parsed from CAP-format aka Common Alerting Protocol.
 
-- [User interface](#user-interface)
-    * [General components](#general-components)
-        + [Warning selectors](#warning-selectors)
-        + [Last updated](#last-updated)
-        + [Show legend](#show-legend)
-    * [Map view](#map-view)
-        + [Date selectors](#date-selectors)
-        + [Warning type filters](#warning-type-filters)
-    * [Text list](#text-list)
-    * [Legend](#legend)
-- [Configuration options](#configuration-options)
-    * [Datasources](#datasources)
-        + [Example JSON](#example-json)
-    * [Selectors](#selectors)
-        + [Name](#name)
-        + [Zoom settings](#zoom-settings)
-            - [Example JSON](#example-json-1)
-    * [Legend panel](#legend-panel)
-        + [Warning severities](#warning-severities)
-            - [Name](#name-1)
-        + [Warning severities example](#warning-severities-example)
-            - [Example description](#example-description)
-        + [Warning icon legends](#warning-icon-legends)
-            - [Title](#title)
-        + [Legend panel example JSON](#legend-panel-example-json)
-- [Links](#links)
-
 ## User interface
 UI shows warnings in two sections: map view and text listing.
 
