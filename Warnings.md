@@ -75,8 +75,12 @@ line which is scrollable in case all selectors don't fit on screen.
 
 ### Text list
 Text list shows warnings for selected datasource for the next X days (number of days is defined in configuration). Warnings are show in categories where 
-worst case warning is on the top. Otherwise warnings are in alphabetical order starting from A. User can expand category type to show more information about 
-that category.
+worst case warning is on the top. Otherwise warnings are in alphabetical order starting from A.
+
+Each warning category is an accordion which can be opened of closed. While closed, category icon is shown with highest severity. Each day is visualized so 
+it shows when warnings of that category are valid. Warning category name and validity is also in text format. When category accordion is open, it lists all 
+warnings which are valid in visualized period (in the picture it's 5 days). Warnings are listed in chronological order starting from earliest warning. More 
+information (description etc) is shown for each warning.
 
 ![Warning in text format](images/text_view.png)
 
