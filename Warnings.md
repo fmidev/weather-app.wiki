@@ -79,6 +79,7 @@ Configuration is in JSON-format.
 | default_datasource_index | integer | false | Which datasource is selected as default. Default value 0. |
 | show_selectors | boolean | false | Is datasource selectors shown? Can't change datasource from UI if false. Default: true. |
 | selectors | Array (see below) | false | Selector configurations. Default: empty list. |
+
 This table describes configuration's first level.
 
 ### Datasources
@@ -87,6 +88,7 @@ This table describes configuration's first level.
 | id | integer | 0 | true | Define datasource ID which can be used when referring to a datasource. Must be unique. |
 | url | String | TODO | true | CAP datasource url with parameters. Description of url options below. |
 | url_icons | String | TODO | true | Datasource for used icons. Description of url options below. |
+
 This table describes datasources -parameter in base configuration.
 
 CAP datasource url options: TODO
@@ -131,6 +133,7 @@ CAP icons datasource url options: TODO
 | is_own_location | boolean | false | Is this selector showing located location - uses located location name. Default: false. |
 | name | Array (see below) | true | Localized button name. Own location is an exception. |
 | zoom_settings | Array (see below) | true | Define zoom-settings when this button is pressed. |
+
 This table describes selectors -parameter in base configuration.
 
 #### Name
@@ -138,6 +141,7 @@ This table describes selectors -parameter in base configuration.
 | --- | --- | --- | --- |
 | lang | String | true | Language ISO code |
 | value | String | true | Severity description in given ISO code |
+
 This table describes name-parameter used in Selectors.
 
 #### Zoom settings
@@ -174,6 +178,7 @@ TODO
 | warning_severities | Array (see below) | true | Lists all possible severities in localized format |
 | warning_severities_example | Array (see below) | false | Show examples of different warning severities. Default: empty list. |
 | warning_icon_legends | Array (see below) | true | Lists all possible warning icon legends |
+
 This table describes Legend panel config's first level.
 
 #### Warning severities
@@ -182,6 +187,7 @@ This table describes Legend panel config's first level.
 | severity_level | integer | true | true | Severity level index for example. Not visible in UI. |
 | name | Array (see below) | true | true | Localized name of the severity level. Is shown in UI. |
 | color | String | true | true | Color code in hex for this severity. Use accessible codes! |
+
 This table describes warning_severities -parameter used in Legend panel.
 
 ##### Name
@@ -189,6 +195,7 @@ This table describes warning_severities -parameter used in Legend panel.
 | --- | --- | --- | --- |
 | lang | String | true | Language ISO code |
 | value | String | true | Severity description in given ISO code |
+
 This table describes name-parameter used in warning severities.
 
 #### Warning severities example
@@ -196,6 +203,7 @@ This table describes name-parameter used in warning severities.
 | --- | --- | --- | --- |
 | example_index | integer | true | Index of example |
 | example_description | Array (see below) | true | Example config |
+
 This table describes warning_severities_example -parameter used in Legend panel.
 
 ##### Example description
@@ -203,12 +211,14 @@ This table describes warning_severities_example -parameter used in Legend panel.
 | --- | --- | --- | --- |
 | severities | Array (length 4, see below) | true | List of severity levels for each 6 hour period. |
 | description | String | true | Text which describes example's severity levels. |
+
 This table describes example description -parameter used in Warning severities example
 
 ###### Severities
 | Parameter | Value type | Mandatory | Description |
 | --- | --- | --- | --- |
 | level | Integer | true | One of the severity levels described in Warning severities. |
+
 This table describes severities -parameter used in Example.
 
 #### Warning icon legends
@@ -220,6 +230,7 @@ each datasource with different icons.
 | --- | --- | --- | --- |
 | title | Array | true | Heading of the legend list |
 | datasource_id | integer | true | Id to the datasource in datasource selector configuration. |
+
 This table describes warning icon legends -configuration.
 
 ##### Title
@@ -227,6 +238,7 @@ This table describes warning icon legends -configuration.
 | --- | --- | --- | --- |
 | lang | String | true | Language ISO code |
 | value | String | true | Severity description in given ISO code |
+
 This table describes title-parameter used in Datasource warnings icon legends.
 
 #### Legend panel example JSON
