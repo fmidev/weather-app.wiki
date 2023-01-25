@@ -22,6 +22,3 @@ There are some limitations since widgets are from old app version.
 - Android: https://play.google.com/store/apps/details?id=fi.fmi.mobileweather 
 - Huawei: https://appgallery.huawei.com/app/C102322513
 - IOS: not available
-
-# Release notes
-## Version 3.1.0 (TBA)
