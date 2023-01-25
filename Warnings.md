@@ -40,6 +40,10 @@ can fit on the screen.
 
 ![Date selection buttons](images/date_selectors.png)
 
+#### Own location
+Own location marker is positioned in two different ways. If user presses locate -button from top left corner - position marker to where user is located to. 
+If user searches or selects a location from list - position marker to that location. So marker positioning works the same as in main Map -view.
+
 #### Warning type filters
 There are selectors for each warning type so user can select which type of warnings are shown on the map. Warning selectors are shown in single left aligned 
 line which is scrollable in case all selectors don't fit on screen.
@@ -201,7 +205,7 @@ This table describes warning_severities_example -parameter used in Legend panel.
 | description | String | true | Text which describes example's severity levels. |
 This table describes example description -parameter used in Warning severities example
 
-####### Severities
+###### Severities
 | Parameter | Value type | Mandatory | Description |
 | --- | --- | --- | --- |
 | level | Integer | true | One of the severity levels described in Warning severities. |
