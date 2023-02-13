@@ -12,7 +12,7 @@ UI shows warnings in two sections: map view and text listing.
 ### General components
 #### Warning datasource selectors
 On the top of the map view there are controls for selecting which warning datasources are shown on map and text list. Datasources are defined in configuration 
-file.
+file. Each selector can have multiple datasources. First on the left is for selected location and it's mandatory. Rest of the selectors are in custom order.
 
 ![Warning datasource selectors](images/warning_ds_selectors.png)
 
@@ -69,8 +69,6 @@ its localized description and these listings are configured in configuration fil
 ![Legend panel UI](images/legend_panel.png)
 
 ## Configuration options
-Configuration is in JSON-format.
-
 | Parameter | Value type |  Mandatory | Description |
 | --- | --- | --- | --- |
 | number_of_days | integer | false | How many days are taken into account when visualizing warnings. Default: 5. |
@@ -83,47 +81,15 @@ Configuration is in JSON-format.
 This table describes configuration's first level.
 
 ### Datasources
-| Parameter | Value type | Default value | Mandatory | Description |
-| --- | --- | --- | --- | --- |
+| Parameter | Value type | Default value | Mandatory | Description                                                                            |
+| --- | --- | -- | --- |----------------------------------------------------------------------------------------|
 | id | integer | 0 | true | Define datasource ID which can be used when referring to a datasource. Must be unique. |
-| url | String | TODO | true | CAP datasource url with parameters. Description of url options below. |
-| url_icons | String | TODO | true | Datasource for used icons. Description of url options below. |
+| url | String | TODO | true | CAP datasource url with parameters. Description of url options below.                  |
+| url_icons | String | fmi | true | ID for which icon set to use. Icons are included in the project.                          |
 
 This table describes datasources -parameter in base configuration.
 
 CAP datasource url options: TODO
-CAP icons datasource url options: TODO
-
-#### Example JSON
-```
-{
-  "datasources": [{
-    "id": 0,
-    "name": [{
-      "lang": "en",
-      "value": "Finland"
-    }],
-    "url": "some url",
-    "url_icons": "some url"
-    }, {
-    "id": 1,
-    "name": [{
-      "lang": "en",
-      "value": "Sea areas"
-    }],
-    "url": "some url",
-    "url_icons": "some url"
-    }, {
-    "id": 2,
-    "name": [{
-      "lang": "en",
-      "value": "Floods"
-    }],
-    "url": "some url",
-    "url_icons": "some url"
-  }]
-}
-```
 
 ### Selectors
 | Parameter | Value type | Mandatory | Description |
@@ -146,31 +112,6 @@ This table describes name-parameter used in Selectors.
 
 #### Zoom settings
 TODO
-
-##### Example JSON
-```
-{
-  "selectors": [{
-    "show_selector": true,
-    "use_datasources": [0, 1, 2],
-    "is_own_location": true
-    }, {
-    "show_selector": true,
-    "use_datasources": [0],
-    "name": [{
-      "lang": "en",
-      "value": "Finland"
-    }]
-    }, {
-    "show_selector": true,
-    "use_datasources": [1],
-    "name": [{
-      "lang": "en",
-      "value": "Sea areas"
-    }]
-  }]
-}
-```
 
 ### Legend panel
 | Parameter | Value type | Mandatory | Description |
@@ -241,43 +182,68 @@ This table describes warning icon legends -configuration.
 
 This table describes title-parameter used in Datasource warnings icon legends.
 
-#### Legend panel example JSON
-```
-{
-  "warning_severities": [{
-    "severity_level": 0,
-    "name": [{
-      "lang": "en",
-      "value": "No danger"
-    }],
-    "color": "ebf9f6"
-  },
-  {
-    "severity_level": 1,
-    "name": [{
-      "lang": "en",
-      "value": "Potentially dangerous"
-    }],
-    "color": "fffb7b"
-  }],
-  "warning_severities_example": [{
-    "severities": [{
-      "level": 1
-    }, {
-      "level": 0
-    }, {
-      "level": 0
-    }, {
-      "level": 1
-    }],
-    "description": "This is just an example where first and last 6 hour period have some warning active."
-  }],
-  "warning_icon_legends": [{
-	"title": "Warnings in land areas",
-	"datasource_id": 0
-  }]
-}
-```
+## Parsing CAP-data and viewing it on UI
+### Parsing
+Parse all mandatory and some optional fields from CAP-messages.
+
+Other parsing rules:
+
+| Parameter             | Action                                                                  |
+|-----------------------|-------------------------------------------------------------------------|
+| Alert.Status          | Parse messages with code value: Actual                                  |
+| Alert.MsgType         | Ignore message with code value: Ack                                     |
+| Alert.Score           | Parse messages with code value: Public                                  |
+| Info.Category         | Parse messages with code value: Met                                     |
+| Info.Event            | Type of warning, compare to fixed list of types to map correct icon etc |
+| Info.Urgency          | Parse messages with code value: Immediate, Expected, Future             |
+| Info.Severity         | Ignore message with code value: Unknown                                 |
+| Resource.ResourceDesc | Accept only text                                                        |
+| Resource.MimeType     | Accept only plain?                                                      |
+| Area.Polygon/Circle   | Ignore messages without polygon or circle.                              |
+
+List of Info.Event texts:
+
+| Text  | Value |
+|-------|-------|
+| TODO: | TODO: |
+
+
+### CAP -fields on UI
+#### Alert
+| Parameter      | Description      |
+|----------------|------------------|
+| Message ID     | Not visualized   |
+| Sender ID      | Not visualized   |
+| Sent Date/Time | See image below  |
+| Message status | Not visualized   |
+| Message type   | Not visualized   |
+| Scope          | Not visualized   |
+
+TODO: image
+
+#### Info
+| Parameter      | Description     | Optional CAP field |
+|----------------|-----------------|--------------------|
+| Event Category | Not visualized  | No                 |
+| Event Type     | Not visualized  | No                 |
+| Urgency        | Not visualized  | No                 |
+| Severity       | See image below | No                 |
+| Certainty      | Not visualized  | No                 |
+| Expires        | See image below | Yes                |
+
+TODO: image
+
+#### Resource
+| Parameter   | Description     |
+|-------------|-----------------|
+| Description | See image below |
+
+#### Area
+| Parameter        | Description       | Optional CAP field |
+|------------------|-------------------|--------------------|
+| Area description | Not visualized    | No                 |
+| Area polygon     | Visualized on map | Yes                |
+| Area circle      | Visualized on map | Yes                |
 
 ## Links
 - CAP format definition: http://docs.oasis-open.org/emergency/cap/v1.2/CAP-v1.2-os.html
