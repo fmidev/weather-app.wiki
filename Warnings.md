@@ -46,7 +46,7 @@ If user searches or selects a location from list - position marker to that locat
 
 #### Warning type filters
 There are selectors for each warning type so user can select which type of warnings are shown on the map. Warning selectors are shown in single left aligned 
-line which is scrollable in case all selectors don't fit on screen.
+line which is scrollable in case all selectors don't fit on screen. Selectors are ordered primarily in severity order (highest severity on left) and alphabetical order as secondary order.
 
 ![Buttons for filterin warnings on map](images/type_filters.png)
 
@@ -72,7 +72,7 @@ its localized description and these listings are configured in configuration fil
 Configuration is in JSON-format.
 
 | Parameter | Value type |  Mandatory | Description |
-| --- | --- | --- | --- | 
+| --- | --- | --- | --- |
 | number_of_days | integer | false | How many days are taken into account when visualizing warnings. Default: 5. |
 | map_height | integer | true | Defines the height of the map view in pixels. |
 | datasources | Array (see below) | true | Define all used datasources. |
