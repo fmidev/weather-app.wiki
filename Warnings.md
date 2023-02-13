@@ -191,7 +191,7 @@ Other parsing rules:
 | Parameter             | Action                                                                  |
 |-----------------------|-------------------------------------------------------------------------|
 | Alert.Status          | Parse messages with code value: Actual                                  |
-| Alert.MsgType         | Ignore message with code value: Ack                                     |
+| Alert.MsgType         | Ignore message with code value: Ack, Error                              |
 | Alert.Score           | Parse messages with code value: Public                                  |
 | Info.Category         | Parse messages with code value: Met                                     |
 | Info.Event            | Type of warning, compare to fixed list of types to map correct icon etc |
