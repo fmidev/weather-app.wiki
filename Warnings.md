@@ -197,8 +197,8 @@ Other parsing rules:
 | Info.Event            | Type of warning, compare to fixed list of types to map correct icon etc |
 | Info.Urgency          | Parse messages with code value: Immediate, Expected, Future             |
 | Info.Severity         | Ignore message with code value: Unknown                                 |
-| Resource.ResourceDesc | Accept only text                                                        |
-| Resource.MimeType     | Accept only plain?                                                      |
+| Resource.ResourceDesc | Accept only text. Possibly field can be ignored...                      |
+| Resource.MimeType     | Accept only plain? Possibly field can be ignored...                     |
 | Area.Polygon/Circle   | Ignore messages without polygon or circle.                              |
 
 List of Info.Event texts:
@@ -210,14 +210,14 @@ List of Info.Event texts:
 
 ### CAP -fields on UI
 #### Alert
-| Parameter      | Description      |
-|----------------|------------------|
-| Message ID     | Not visualized   |
-| Sender ID      | Not visualized   |
-| Sent Date/Time | See image below  |
-| Message status | Not visualized   |
-| Message type   | Not visualized   |
-| Scope          | Not visualized   |
+| Parameter      | Description    |
+|----------------|----------------|
+| Message ID     | Not visualized |
+| Sender ID      | Not visualized |
+| Sent Date/Time | Not visualized |
+| Message status | Not visualized |
+| Message type   | Not visualized |
+| Scope          | Not visualized |
 
 TODO: image
 
@@ -229,6 +229,8 @@ TODO: image
 | Urgency        | Not visualized  | No                 |
 | Severity       | See image below | No                 |
 | Certainty      | Not visualized  | No                 |
+| Description    | See image below | Yes                |
+| Effective      | See image below | Yes                |
 | Expires        | See image below | Yes                |
 
 TODO: image
@@ -236,7 +238,8 @@ TODO: image
 #### Resource
 | Parameter   | Description     |
 |-------------|-----------------|
-| Description | See image below |
+| Description | Not visualized  |
+| MimeType    | Not visualized  |
 
 #### Area
 | Parameter        | Description       | Optional CAP field |
