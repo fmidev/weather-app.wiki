@@ -1,23 +1,23 @@
 > This page contains descriptions of components which are used in several pages.
 
-# User interface
+## User interface
 
-## Location panel
+### Location panel
 Location panel is used to choose which location is used to fetch weather data. Location panel has Locate-button for using device's own location ability and 
 a section for manual location selection from a list of saved or previously searched locations or user can search location with a search string.
 
 TODO: image
 
-### Locate -button
+#### Locate -button
 Pressing Locate-button will ask device to locate it. Location accuracy is totally device dependant. After locating device will deliver coordinates which are 
 used to find a name for the location. This name is shown in the location selection -section. If user is located to a location via Locate-button, a small 
 pin -icon is shown next to the location name.
 
-### Location selection -section
+#### Location selection -section
 This section has the name of location which is selected or where user is located to as well as a Search -button. If user is located to a location via Locate-button, a small
 pin -icon is shown next to the location name. Selecting either of those will open the Location selection -view.
 
-#### Location selection -view
+##### Location selection -view
 This view has elements for showing info panel about view's functions, searching a location with a string, locating user to a location, selecting and editing 
 saved locations and a list of previously searched locations.
 
@@ -50,5 +50,5 @@ forgetting all searched locations: Clear all previous searches.
 
 TODO: image
 
-# Configuration
+## Configuration
 TODO:
