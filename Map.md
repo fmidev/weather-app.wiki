@@ -33,3 +33,6 @@ sources. Observations are past and actually measured values. Forecasts are from 
 timesteps depend on chosen layer. On some layers timestep can be 15min and on other layers it can be one hour.
 
 TODO: image
+
+## Configuration
+TODO:
