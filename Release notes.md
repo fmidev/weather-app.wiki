@@ -1,2 +1,1 @@
-# Release notes
-## Version 3.1.0 (TBA)
+# Version 3.1.0 (TBA)

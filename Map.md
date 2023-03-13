@@ -1,16 +1,15 @@
-# Map
 > This page describes Map-page functionality and settings. Map-page visualizes chosen layer on a map.
  
-## User interface
+# User interface
 UI has three sections: location -section on the top for choosing location (this is shared with Weather -page), map -section in the middle for choosing a layer 
 which is visualized on the map component and time chooser -section in the bottom for animation settings and time selection.
 
 TODO: image
 
-### Location -section
+## Location -section
 Described in here: [link to General page](#https://github.com/fmidev/weather-app/wiki/General#location-panel).
 
-### Map -section
+## Map -section
 Map section contains a map component, zoom buttons, info-button and layer selection -button.
 
 **Map component** is native to used device. So it looks different on IOS and Android for example. Map component can also have limitations and that's why 
@@ -25,7 +24,7 @@ visualized on the map component. Currently only one layer can be selected at a t
 
 TODO: image
 
-### Time chooser -section
+## Time chooser -section
 Time chooser -section has controls for starting and stopping animation as well as a time slider which shows available timesteps as well as selected time. Visualized time is selected either with
 animation or manually sliding the timeslider sideways. Section also tells the user is selected (aka visualized) time forecast (future) or an observation 
 (past). Forecast and observations have different data 
@@ -34,5 +33,5 @@ timesteps depend on chosen layer. On some layers timestep can be 15min and on ot
 
 TODO: image
 
-## Configuration
+# Configuration
 TODO:
