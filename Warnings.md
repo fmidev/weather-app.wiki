@@ -194,7 +194,7 @@ Other parsing rules:
 | Alert.MsgType         | Ignore message with code value: Ack, Error                              |
 | Alert.Score           | Parse messages with code value: Public                                  |
 | Info.Category         | Parse messages with code value: Met                                     |
-| Info.Event            | Type of warning, compare to fixed list of types to map correct icon etc |
+| Info.Event            | Type of warning, compare to fixed list of types to map correct icon etc. Event types defined in here: https://alerts.fmi.fi/cap/profile/current/#event |
 | Info.Urgency          | Parse messages with code value: Immediate, Expected, Future             |
 | Info.Severity         | Ignore message with code value: Unknown                                 |
 | Resource.ResourceDesc | Accept only text. Possibly field can be ignored...                      |
