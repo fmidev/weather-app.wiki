@@ -4,7 +4,7 @@
 UI has 4 main sections: Location panel, next hour's forecast, 10-day forecast and observations.
 
 ### Location -section
-Described in here: [link to General page](#https://github.com/fmidev/weather-app/wiki/General#location-panel).
+Described in here: [link to General page](#https://github.com/fmidev/weather-app/wiki/General-components#location-panel).
 
 ### Next hour's forecast
 Next hour's forecast -section show weather forecast for the next full hour for the selected location. Section shows the time of the next full hour, weather 
