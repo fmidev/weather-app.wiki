@@ -1,4 +1,4 @@
-> 1/2023 - FMI Weather app wiki is very much in "Work in progress" -state.
+> 4/2023 - FMI Weather app wiki is in "Work in progress" -state.
 
 ## Introduction
 FMI Weather app was redesigned in 2022 because old app had become to end of its lifecycle. Basic design ideas were not to make too big changes to UI while 
