@@ -9,8 +9,7 @@ document.
 
 ## General
 ### Environment
-FMI Weather app is coded with react and it's published for IOS, Android and Huawei. App uses FMI's Smartmet Server to get its data. There are also widgets 
-available although they still need to be remade.
+FMI Weather app is coded with react-native and it's published for IOS, Android and Huawei. App uses FMI's Smartmet Server to get its data. There are also widgets available although they still need to be remade.
 
 ## Limitations
 ### Map
