@@ -4,8 +4,7 @@
 FMI Weather app was redesigned in 2022 because old app had become to end of its lifecycle. Basic design ideas were not to make too big changes to UI while 
 still adding something new.
 
-FMI Weather app has three main screens: map, local weather and warnings. There is also a page for settings etc. Each of these screens are described in this 
-document.
+FMI Weather app has three main views: map, local weather and warnings. There is also a view for settings etc. Each of these views are described in this document on their own pages.
 
 ## General
 ### Environment
