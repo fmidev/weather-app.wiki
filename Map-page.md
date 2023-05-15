@@ -34,4 +34,4 @@ timesteps depend on chosen layer. On some layers timestep can be 15min and on ot
 TODO: image
 
 ## Configuration
-TODO:
+[Link to Map -view configuration](https://github.com/fmidev/weather-app/wiki/Default-configuration-file-(defaultConfig.ts)#map)
