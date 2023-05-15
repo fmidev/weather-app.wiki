@@ -7,7 +7,7 @@ which is visualized on the map component and time chooser -section in the bottom
 TODO: image
 
 ### Location -section
-Described in here: [link to General page](https://github.com/fmidev/weather-app/wiki/General-components#location-panel).
+[link to General UI page](https://github.com/fmidev/weather-app/wiki/General-user-interface-and-its-configurations#location-panel).
 
 ### Map -section
 Map section contains a map component, zoom buttons, info-button and layer selection -button.
