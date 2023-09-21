@@ -1,5 +1,3 @@
-> This page describes general UI functionality and configurations
-
 ## Location top panel
 ![image (1)](https://github.com/fmidev/weather-app/assets/19926629/5c8818e4-9f17-45b6-a936-40d19b36c139)
 
