@@ -1,5 +1,3 @@
-> This page describes Map-page functionality.
-
 UI has three sections: location -section on the top for choosing location (this is shared with Weather -page), map -section in the middle for choosing a layer 
 which is visualized on the map component and time chooser -section in the bottom for animation settings and time selection.
 
