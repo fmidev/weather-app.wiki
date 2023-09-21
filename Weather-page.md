@@ -1,5 +1,3 @@
-> This page describes how Weather -page work and what are its configurations
-
 UI has 4 main sections: Location panel, next hour's forecast, 10-day forecast and observations.
 
 ## Location -section
