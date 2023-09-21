@@ -1,5 +1,3 @@
-> This page describes how Other -page works
-
 UI contains header -section, menu -section and follow us -section.
 
 ![image (10)](https://github.com/fmidev/weather-app/assets/19926629/a4e1b573-4c71-4f3f-900d-ba1b79d50af7)
