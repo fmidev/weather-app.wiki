@@ -21,6 +21,7 @@ saved locations and a list of previously searched locations.
 
 _**Info-button**_ will open a bottom slider panel bottom which contains help about how different UI elements work.
 
+### Search location -section
 _**Search for a location -input field**_ uses autocomplete interface to find location names which match search string. Search results are listed 
 below the input 
 field. User can select a location and/or user can save that location to saved locations -list by selecting star shaped Remember -button on the same row as 
@@ -28,11 +29,13 @@ location. Remember -button can also be used to "forget" the saved location so it
 
 _**Find my location -button**_ works similar as Locate-button. Selecting this will also close Location selection -view.
 
+### My places -section
 _**My places -section**_ lists all saved locations. User can select a location from the list and app will close the Location selection -view and set selected 
 location as selected location (center map or show weather data for that location for example). User can save that location to saved locations -list by 
 selecting star shaped Remember -button on the same row as location. This section is only visible if there is saved locations. There is also a button for 
 forgetting all saved locations: Clear all my places.
 
+### Previous searches -section
 _**Previous searches -section**_ show a number of previously searched locations. User can select a location from the list and app will close the Location 
 selection -view and set selected location as selected location (center map or show weather data for that location for example). User can save that location 
 to saved locations -list by selecting star shaped Remember -button on the same row as location. There is also a button for
