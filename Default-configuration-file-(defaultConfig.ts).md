@@ -88,6 +88,7 @@ Layers is an array which contain Objects for each layer. This layer-object is de
 ### weather
 These settings are used in Weather -view.
 | Parameter | Value type | Description |
+| --- | --- | --- |
 | apiUrl | String (url) | URL where timeseries queries are made to. |
 | useCardinalsForWindDirection | boolean | Are wind directions rounded to cardinals (NW, N, NE...) or is 1 degree accuracy used. |
 | forecast | Object (see below) | Settings for forecasts. |
@@ -95,6 +96,7 @@ These settings are used in Weather -view.
 
 #### forecast
 | Parameter | Value type | Description |
+| --- | --- | --- |
 | updateInterval | Integer | How often forecast data is refreshed. |
 | timePeriod | String or number | TODO: needs more information... |
 | data | Object (see below) | Define which parameters are fetched from which producer |
@@ -104,11 +106,13 @@ These settings are used in Weather -view.
 
 ##### data
 | Parameter | Value type | Description |
+| --- | --- | --- |
 | producer | String | Name of the Timeseries producer |
 | parameters | Array | Array of parameter names |
 
 #### observation
 | Parameter | Value type | Description |
+| --- | --- | --- |
 | enabled | Boolean | Is observations -section enabled? |
 | updateInterval | Integer | How often observation data is refreshed |
 | numberOfStations | Integer | How many stations are shown in station selector at max |
@@ -118,11 +122,13 @@ These settings are used in Weather -view.
 
 ##### producer
 | Parameter | Value type | Description |
+| --- | --- | --- |
 | FI | String | Producer name for locations on Parameter -country code |
 | default | String | Producer name for other locations which are not defined. |
 
 ### warnings
 | Parameter | Value type | Description |
+| --- | --- | --- |
 | enabled | Boolean | Is Warnings-page enabled |
 | useCapView | Boolean | Use CAP -warnings UI or not |
 | updateInterval | Integer | How often warnings are refreshed |
@@ -131,6 +137,7 @@ These settings are used in Weather -view.
 
 ### settings
 | Parameter | Value type | Description |
+| --- | --- | --- |
 | languages | Array | Array of language code Strings |
 | units | Object | Object which units (String "m/s" for example) are used for temperature, precipitation, wind and pressure. |
 | clockType | Integer | 24 or 12 hour clock |
@@ -138,16 +145,19 @@ These settings are used in Weather -view.
 
 ### announcements
 | Parameter | Value type | Description |
+| --- | --- | --- |
 | enabled | Boolean | Are announcements enabled |
 | updateInterval | Integer | How often announcements are refreshed |
 | api | Object | Object for setting announcement API URL for each supported language. Object key is language code and value is API URL. |
 
 ### socialMediaLinks
 | Value type | Description |
+| --- | --- |
 | Array (see below) | Array of Objects defining social media links |
 
 #### Object for social media links
 | Parameter | Value type | Description |
+| --- | --- | --- |
 | name | String | Name of the social media platform |
 | icon | String | Icon name |
 | appUrl | String | App url for the account. For example: instagram://user?username=ilmatieteenlaitos |
