@@ -14,6 +14,7 @@ Default configuration is included in the app, but each setting can be overrided 
 | settings | Object (see below) | Settings -view settings. |
 | announcements | Object (see below) | Application announcements -settings. |
 | socialMediaLinks | Object (see below) | Social media -settings. |
+| onboardingWizard | Object (see below) | Onboarding wizard -settings. |
 
 ### dynamicConfig
 | Parameter | Value type | Description |
@@ -69,10 +70,12 @@ Layers is an array which contain Objects for each layer. This layer-object is de
 ##### sources
 | Parameter | Value type | Description |
 | --- | --- | --- |
-| source | String | Which datasource setting is used. Defined in map.datasources.XXX. Use XXX as value. |
+| source | String | Which datasource setting is used. Defined in map.sources.XXX. Use XXX as value. |
 | type | String | Either 'observation' or 'forecast'. |
 | layer | String | Layer's id in dataquery to datasource. Only for WMS-type. |
-| customParameters | Object | Possible custom parameters to Geoserver etc. Only for WMS-type. |
+| customParameters | Object | Possible custom parameters to Geoserver etc. Possible parameters depend on used service. Only for WMS-type of source. |
+| times | Object (see below) | Timestep settings for the time selector. |
+| tileSize | Integer | Tilesize for WMS-layers. Prefer 1024. |
 | parameters | Array | Array of parameters as Strings. Only for Timeseries-type. |
 | keyword | Array of keywords as Strings. Only for Timeseries-type. |
 
@@ -85,4 +88,32 @@ Layers is an array which contain Objects for each layer. This layer-object is de
 
 ### weather
 These settings are used in Weather -view.
-Todo:
+| Parameter | Value type | Description |
+| apiUrl | String (url) | URL where timeseries queries are made to. |
+| useCardinalsForWindDirection | boolean | Are wind directions rounded to cardinals (NW, N, NE...) or is 1 degree accuracy used. |
+| forecast | Object (see below) | Settings for forecasts. |
+| observation | Object (see below) | Settings for observations. |
+
+#### forecast
+| Parameter | Value type | Description |
+| updateInterval | Integer | How often forecast data is refreshed. |
+| timePeriod | String or number | TODO: needs more information... |
+| data | Object (see below) | Define which parameters are fetched from which producer |
+| defaultParameters | Array | Which parameters are visible by default. Array values are same as data-object's parameter names. |
+| excludeDayDuration | Boolean | Exclude length of day section. |
+| excludePolarNightAndMidnightSun | Boolean | Exclude polar night and midnight sun -section. |
+
+#### data
+| Parameter | Value type | Description |
+| producer | String | Name of the Timeseries producer |
+| parameters | Array | Array of parameter names |
+
+### observation
+| Parameter | Value type | Description |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+
+| | | |
