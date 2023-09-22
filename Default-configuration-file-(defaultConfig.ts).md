@@ -133,7 +133,7 @@ These settings are used in Weather -view.
 | useCapView | Boolean | Use CAP -warnings UI or not |
 | updateInterval | Integer | How often warnings are refreshed |
 | webViewUrl | String | URL to the SmartAlert Client |
-| apiUrl | Object | URL to SmartAlert Client's API for each language. Use lang code as key and url as value. |
+| apiUrl | Object | URL to Warnings backend for each language. Use lang code as key and url as value. |
 
 ### settings
 | Parameter | Value type | Description |
