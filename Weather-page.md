@@ -1,3 +1,5 @@
+Weather page contains Next hour's forecast, 10-day forecast and Observations.
+
 ## Next hour's forecast
 ![image (4)](https://github.com/fmidev/weather-app/assets/19926629/5c8e7724-984e-4f07-b19c-c3c16dc51b17)
 
