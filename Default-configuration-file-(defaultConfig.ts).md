@@ -13,6 +13,7 @@ Default configuration is included in the app, but each setting can be overrided 
 | settings | Object (see below) | Settings -view settings. |
 | announcements | Object (see below) | Application announcements -settings. |
 | socialMediaLinks | Object (see below) | Social media -settings. |
+| unresolvedGeoIdErrorMessage | Object ( see below) | Object key is language code and value is an Object which defines error message which is shown when fetching forecasts outside service area. |
 | onboardingWizard | Object (see below) | Onboarding wizard -settings. |
 
 ### dynamicConfig
@@ -162,3 +163,14 @@ These settings are used in Weather -view.
 | icon | String | Icon name |
 | appUrl | String | App url for the account. For example: instagram://user?username=ilmatieteenlaitos |
 | url | String | URL to the account at the social media platform |
+
+### unresolvedGeoIdErrorMessage
+| Parameter | Value type | Description |
+| --- | --- | --- |
+| title | String | Title of the error message |
+| additionalInfo | String | Error message |
+
+### onboardingWizard
+| Parameter | Value type | Description |
+| --- | --- | --- |
+| enabled | Boolean | Is onboarding wizard enabled |
