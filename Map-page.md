@@ -1,9 +1,6 @@
 UI has three sections: location -section on the top for choosing location (this is shared with Weather -page), map -section in the middle for choosing a layer 
 which is visualized on the map component and time chooser -section in the bottom for animation settings and time selection.
 
-## Location -section
-Location panel is described here: [link](https://github.com/fmidev/weather-app/wiki/General-user-interface-and-its-configurations#location-panel)
-
 ## Map -section
 Map section contains a map component, zoom buttons, info-button and layer selection -button.
 
