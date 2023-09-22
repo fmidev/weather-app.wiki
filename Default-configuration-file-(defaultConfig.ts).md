@@ -9,7 +9,6 @@ Default configuration is included in the app, but each setting can be overrided 
 | location | Object (see below) | Default location settings. |
 | map | Object (see below) | Map -view settings. |
 | weather | Object (see below) | Weather -view settings. |
-| observation | Object (see below) | Observations -view settings. |
 | warnings | Object (see below) | Warnings -view settings. |
 | settings | Object (see below) | Settings -view settings. |
 | announcements | Object (see below) | Application announcements -settings. |
@@ -103,17 +102,53 @@ These settings are used in Weather -view.
 | excludeDayDuration | Boolean | Exclude length of day section. |
 | excludePolarNightAndMidnightSun | Boolean | Exclude polar night and midnight sun -section. |
 
-#### data
+##### data
 | Parameter | Value type | Description |
 | producer | String | Name of the Timeseries producer |
 | parameters | Array | Array of parameter names |
 
-### observation
+#### observation
 | Parameter | Value type | Description |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
+| enabled | Boolean | Is observations -section enabled? |
+| updateInterval | Integer | How often observation data is refreshed |
+| numberOfStations | Integer | How many stations are shown in station selector at max |
+| producer | Object (see below) | Producer settings |
+| timePeriod | How far into history we'll show observations | |
+| parameters | Array | Array of parameter names |
 
-| | | |
+##### producer
+| Parameter | Value type | Description |
+| FI | String | Producer name for locations on Parameter -country code |
+| default | String | Producer name for other locations which are not defined. |
+
+### warnings
+| Parameter | Value type | Description |
+| enabled | Boolean | Is Warnings-page enabled |
+| useCapView | Boolean | Use CAP -warnings UI or not |
+| updateInterval | Integer | How often warnings are refreshed |
+| webViewUrl | String | URL to the SmartAlert Client |
+| apiUrl | Object | URL to SmartAlert Client's API for each language. Use lang code as key and url as value. |
+
+### settings
+| Parameter | Value type | Description |
+| languages | Array | Array of language code Strings |
+| units | Object | Object which units (String "m/s" for example) are used for temperature, precipitation, wind and pressure. |
+| clockType | Integer | 24 or 12 hour clock |
+| themes | Object | Object for enabling light and dark -themes. Key light/dark and value Boolean. |
+
+### announcements
+| Parameter | Value type | Description |
+| enabled | Boolean | Are announcements enabled |
+| updateInterval | Integer | How often announcements are refreshed |
+| api | Object | Object for setting announcement API URL for each supported language. Object key is language code and value is API URL. |
+
+### socialMediaLinks
+| Value type | Description |
+| Array (see below) | Array of Objects defining social media links |
+
+#### Object for social media links
+| Parameter | Value type | Description |
+| name | String | Name of the social media platform |
+| icon | String | Icon name |
+| appUrl | String | App url for the account. For example: instagram://user?username=ilmatieteenlaitos |
+| url | String | URL to the account at the social media platform |
