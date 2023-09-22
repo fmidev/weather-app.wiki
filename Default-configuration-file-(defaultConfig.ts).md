@@ -1,5 +1,3 @@
-> This page describes default configuration file's content
-
 ## Default configuration aka defaultConfig.ts
 Default configuration is included in the app, but each setting can be overrided by dynamic configuration file somewhere in internet.
 
