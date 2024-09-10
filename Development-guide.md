@@ -1,4 +1,4 @@
-Purpose of this page is to help developers from international forks to get started with the project. 
+Purpose of this page is to help developers from international forks to get started with the project. Any international fork related settings should be added into that fork's own wiki-page.
 
 ## Requirements
 - iOS development requires Mac + Xcode as well as Developer -role in App Store’s organisation so Xcode can download required certificates
