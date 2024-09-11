@@ -21,5 +21,34 @@ Purpose of this page is to help developers from international forks to get start
   - more information about each setting can be found from project’s Github wiki-page and FMI version’s wiki-page 
   - defaultConfig should NEVER be saved to version control
 
-## Other things to consider
-- Updates can and will be merged from FMI -version so any major changes to forked International project can be breaking changes and prevent merging new changes from FMI -version.
+## Preparing for deployment to App Store and Play Store
+- Create release-YYYY-MM-DD -branch from main
+- Update version number to package.json (use semantic versioning)
+- Commit and push all changes to release-YYYY-MM-DD -branch
+
+## Deploying application from Github to App Store and Play Store
+- Go to Actions -page and select CI / CD -workflow
+- Select Run workflow
+  - Select branch to deploy (release-YYYY-MM-DD)
+  - Select platform (best practice is to select either iOS or Android)
+  - Set increment build and version number to true (without this build number will not be updated and stores will reject deployment)
+- Run workflow
+- Now run workflow for the second platform with same settings
+- After both workflows are done, create a pull request from release-YYYY-MM-DD to main and merge it to main -branch 
+- Go to App Store Connect and Google Play Console to check that new version is available
+
+## Testing
+### App Store
+- App Store Connect is used to deploy iOS application
+- Go to Testflight -tab and you should see the new version there
+- Those users who are registered in Testflight will get notification about new version automatically
+### Google Play
+- Google Play Console is used to deploy Android application
+- There are three different testing tracks you can use: internal, closed and open
+- Internal track is for developers and testers and doesn't require review - use that one for testing
+- Create new release to internal track and select testers
+- Publish release
+- Sooner or later new version is available for testers
+
+## Disclaimer
+- Updates can and will be merged from FMI -version to international versions so any major changes to forked International project can be breaking changes and prevent merging new changes from FMI -version.
