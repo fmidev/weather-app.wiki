@@ -13,6 +13,7 @@ Default configuration is included in the app, but each setting can be overrided 
 | socialMediaLinks | Object (see below) | Social media -settings. |
 | unresolvedGeoIdErrorMessage | Object ( see below) | Object key is language code and value is an Object which defines error message which is shown when fetching forecasts outside service area. |
 | onboardingWizard | Object (see below) | Onboarding wizard -settings. |
+| feedback | Object (see below) | Feedback -settings. |
 
 ### dynamicConfig
 | Parameter | Value type | Description |
@@ -178,3 +179,10 @@ These settings are used in Weather -view.
 | Parameter | Value type | Description |
 | --- | --- | --- |
 | enabled | Boolean | Is onboarding wizard enabled |
+
+### feedback
+| Parameter | Value type | Description |
+| --- | --- | --- |
+| enabled | Boolean | Is feedback enabled |
+| email | string | Email address where feedback is sent |
+| subject | Object | Object key is language code and value is title for feedback email. |
