@@ -63,7 +63,8 @@ Layers is an array which contain Objects for each layer. This layer-object is de
 | name | Object | Name of the layer for each language. Language as key and localized value as value. For example "en: 'Observed and forecasted precipitation, Finland'". |
 | sources | Array (see below) | Datasource settings for observations and forecasts. |
 | times | Object (see below) | Layer's time settings. |
-| tileSize | Integer | Tilesize in pixels. Prefer 1024. |
+| tileSize | Integer or Object (see below)  | Tilesize in pixels. |
+| tileFormat | String | Image format for tiles, usually png or webp. |
 
 ##### sources
 | Parameter | Value type | Description |
@@ -73,7 +74,6 @@ Layers is an array which contain Objects for each layer. This layer-object is de
 | layer | String | Layer's id in dataquery to datasource. Only for WMS-type. |
 | customParameters | Object | Possible custom parameters to Geoserver etc. Possible parameters depend on used service. Only for WMS-type of source. |
 | times | Object (see below) | Timestep settings for the time selector. |
-| tileSize | Integer | Tilesize for WMS-layers. Prefer 1024. |
 | parameters | Array | Array of parameters as Strings. Only for Timeseries-type. |
 | keyword | Array of keywords as Strings. Only for Timeseries-type. |
 
@@ -83,6 +83,12 @@ Layers is an array which contain Objects for each layer. This layer-object is de
 | timeStep | Integer | Timestep of the layer in minutes. |
 | observation | Integer | Number of timesteps for observations. |
 | forecast | Integer | Number of timesteps for forecasts. |
+
+##### tileSize
+| Parameter | Value type | Description |
+| --- | --- | --- |
+| android | Integer | tileSize in pixels for Android, prefer 256. |
+| ios | Integer | tileSize in pixels for iOS, prefer 1024 (smaller sizes seem to cause flickering in animation). |
 
 ### weather
 These settings are used in Weather -view.
