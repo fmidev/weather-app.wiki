@@ -20,6 +20,9 @@ Purpose of this page is to help developers from international forks to get start
 - insert all required information to defaultConfig
   - more information about each setting can be found from project’s Github wiki-page and FMI version’s wiki-page 
   - defaultConfig should NEVER be saved to version control
+  - changes to defaultConfig NEED to be updated to Github Actions' environmental variables
+    - Settings -> Secrets and variables -> Actions, update DEFAULTCONFIG's value (you won't be able to see the value, only update it)
+    - Github Actions deploy to stores will read values from DEFAULTCONFIG environmental variable
 
 ## Preparing for deployment to App Store and Play Store
 - Create release-YYYY-MM-DD -branch from main
