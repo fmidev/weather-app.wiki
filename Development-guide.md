@@ -53,5 +53,52 @@ Purpose of this page is to help developers from international forks to get start
 - Publish release
 - Sooner or later new version is available for testers
 
+## Apple Developer account
+Apple's certificates and provisioning profiles are valid for one year. After that, you need to renew them and update them to Github Actions' secrets and variables.
+
+### Requirements
+- Provisioning profile needs a valid certificate to work.
+- Certificate needs a Certificate Signing Request (CSR) file.
+- CSR needs a Mac
+
+### Creating a new Certificate Signing Request (CSR)
+- CSR can be created from Mac's Keychain Access -app.
+  - Open Keychain Access
+  - Go to Keychain Access -> Certificate Assistant -> Request a Certificate from a Certificate Authority
+  - Fill in your email and name
+  - Save the file to your computer
+
+### Renewing new Certificate
+- Go to Apple Developer account (https://developer.apple.com/account/)
+- Go to Certificates, Identifiers & Profiles -page
+- Go to Certificates -page
+- Create new Certificate (valid certificate for the Provisioning Profile)
+  - Select iOS Distribution (App Store and Ad Hoc)
+  - Upload CSR file you created earlier
+  - Download the certificate and save it to your computer
+- Open the certificate (double click) and it will be saved your to Keychain
+- Export the certificate from Keychain
+  - Open Keychain Access
+  - Find the certificate
+  - Right click and select Export
+  - Save the file to your computer as .p12 -file (no password)
+- base64 encode the .p12 -file
+  - `openssl base64 -in certificate.p12 -out certificate_base64.p12.base64`
+- copy its contents to clipboard
+  - `cat certificate_base64.p12.base64 | pbcopy`
+- paste it to Github Actions' secrets and variables (IOS_DIST_SIGNIN_KEY)
+
+### Renewing Provisioning Profile
+- Go to Apple Developer account (https://developer.apple.com/account/)
+- Go to Certificates, Identifiers & Profiles -page
+- Go to Provisioning Profiles -page
+- Create new Provisioning Profile
+  - Select Distribution / App Store Connect
+  - Select the App ID
+  - Select the certificate you created earlier
+  - Name the profile (unique name makes life easier)
+- No need to download the profile
+- Update the profile's name to Github Actions' secrets and variables (IOS_PROVISIONINGPROFILE_NAME)
+
 ## Disclaimer
 - Updates can and will be merged from FMI -version to international versions so any major changes to forked International project can be breaking changes and prevent merging new changes from FMI -version.
