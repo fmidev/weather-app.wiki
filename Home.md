@@ -1,5 +1,3 @@
-**Last updated 9/2023**
-
 ## Introduction
 FMI Weather app was redesigned in 2022 because old app had become to end of its lifecycle. Basic design ideas were not to make too big changes to UI while 
 still adding something new.
@@ -18,5 +16,5 @@ There are some limitations since widgets are from old app version.
 
 ## Links
 - Android: https://play.google.com/store/apps/details?id=fi.fmi.mobileweather 
-- Huawei: https://appgallery.huawei.com/app/C102322513
 - IOS: not available
+- Huawei: https://appgallery.huawei.com/app/C102322513 (not updated anymore)
