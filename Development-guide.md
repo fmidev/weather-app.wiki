@@ -112,7 +112,7 @@ Pipeline source code can be found from `.github/workflows/main.yml`. It uses Fas
 
 ### The latest Android build from main-branch
 
-The latest APK from main branch for testing. Updated every time when there is push to main-branch. The APK can be downloaded from Artifacts section from each run, unzipped and installed with command `adb install latest.apk` to test device.
+Genrates the latest APK from main branch for testing. Updated every time when there is push to main-branch. The APK can be downloaded from Artifacts section from each run, unzipped and installed with command `adb install latest.apk` to test device.
 
 Pipeline source code can be found from `.github/workflows/latest.yml`. It uses Fastlane for build.
 
