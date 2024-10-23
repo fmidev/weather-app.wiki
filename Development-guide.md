@@ -118,6 +118,15 @@ Pipeline source code can be found from `.github/workflows/latest.yml`. It uses F
 
 ## Fastlane
 
+Github Actions pipelines use Fastlane for build and deploy https://fastlane.tools/. You can install it locally on MacOS device with brew 
+
+`brew  install fastlane`
+
+Fastlane commands (lanes) for Android are defined in `android/fastlane/Fastfile`, for iOS there is corresponding `ios/fastlane/Fastfile`. You can test lanes locally with
+
+`fastlane android|ios [lane]`
+
+if you first define environment variables that command depends.
 
 ## Disclaimer
 - Updates can and will be merged from FMI -version to international versions so any major changes to forked International project can be breaking changes and prevent merging new changes from FMI -version.
