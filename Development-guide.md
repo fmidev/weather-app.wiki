@@ -100,5 +100,24 @@ Apple's certificates and provisioning profiles are valid for one year. After tha
 - No need to download the profile
 - Update the profile's name to Github Actions' secrets and variables (IOS_PROVISIONINGPROFILE_NAME)
 
+## Github Actions
+
+There are currently two pipelines in Github actions
+
+### CI / CD
+
+Used to build and deploy release bundles to Testflight and Google Play. It is usually run from release-branch manually.
+
+Pipeline source code can be found from `.github/workflows/main.yml`. It uses Fastlane for build and deploy.
+
+### The latest Android build from main-branch
+
+The latest APK from main branch for testing. Updated every time when there is push to main-branch. The APK can be downloaded from Artifacts section from each run, unzipped and installed with command `adb install latest.apk` to test device.
+
+Pipeline source code can be fround from `.github/workflows/latest.yml`. It uses Fastlane for build.
+
+## Fastlane
+
+
 ## Disclaimer
 - Updates can and will be merged from FMI -version to international versions so any major changes to forked International project can be breaking changes and prevent merging new changes from FMI -version.
