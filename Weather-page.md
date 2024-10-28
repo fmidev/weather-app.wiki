@@ -74,4 +74,4 @@ _**List**_ shows hourly observation values in list format. List is sideways scro
 
 ## Forecast and observation value presentation accuracy ##
 
-Please notice that forecast and observations value are presented with different accuracy. Most forecast values are presented as integer value, except rain precipitation amount with 1 decimal. Observations are more accurate and temperature parameters (temperature, Dew point) are presented with 1 decimal accuracy.
+Please notice that forecast and observation values are presented with different accuracy. Most forecast values are presented as integer value, except rain precipitation amount with 1 decimal. Observations are more accurate and temperature parameters (temperature, Dew point) are presented with 1 decimal accuracy.
