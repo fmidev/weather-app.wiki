@@ -72,3 +72,7 @@ timeline. Only parameter selectors for measured parameters are shown.
 
 ### List format
 _**List**_ shows hourly observation values in list format. List is sideways scrollable if it doesn't fit.
+
+## Forecast and observation value presentation accuracy ##
+
+Please notice that forecast and observations value are presented with different accuracy. Most forecast values are presented as integer value, except rain precipitation amount with 1 decimal. Observations are more accurate and temperature parameters (temperatue, DewPoint) are presented with 1 decimal accuracy.
