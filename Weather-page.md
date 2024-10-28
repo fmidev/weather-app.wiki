@@ -20,8 +20,7 @@ bottom panel to select which parameters are visualized. Info-button opens a bott
 Table format visualizes weather data in a scrollable table. On the top there are day selectors where the user can move the table to selected date. User can 
 also scroll table sideways and day selector will change selected date based on where user is scrolling. 
 
-Each _**day selector**_ date has weather symbol, min and max temperatures for that day. Weather symbol is based on what symbol is for that day at 12UTC or if 
-it's past 12UTC then the symbol is for the next hour. 
+Each _**day selector**_ date has weather symbol, min and max temperatures for that day. Weather symbol is based on what symbol is for that day at 15:00 local time or if it's past then the symbol is for the next hour. 
 
 There are also _**precipitation indicators**_ below each day selector which indicate precipitation intensity for each hour. Light rain in on blueish colors, 
 moderate rain yellow and green, heavy rain is on orange and red. Time which is outside forecast's coverage (for example past time) is visualized on grey.
