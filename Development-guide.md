@@ -128,5 +128,33 @@ Fastlane commands (lanes) for Android are defined in `android/fastlane/Fastfile`
 
 if you first define environment variables that command depends.
 
+## Mockserver
+
+You can test locally warnings and announcements with mockserver, because live warnings and announcements are not always available.
+
+Start mockserver with command
+
+`yarn server`
+
+or 
+
+`yarn server:watch`
+
+if you develop `mockserver/server.js` script. Also install nodemon with `npm install -g nodemon`.
+
+The script prints IP addresses where server is running. The address with numeric IP works in local network and is usually better for development. Change `defaultConfig.ts` or `widgetConfig.json` to use following urls (or numeric IP ones)
+
+### Warning urls
+
+http://localhost:3000/warnings/none
+http://localhost:3000/warnings/traffic
+http://localhost:3000/warnings/wind
+http://localhost:3000/warnings/sea
+
+### Announcements urls
+
+http://localhost:3000/mobileannouncements/none
+http://localhost:3000/mobileannouncements/crisis
+
 ## Disclaimer
 - Updates can and will be merged from FMI -version to international versions so any major changes to forked International project can be breaking changes and prevent merging new changes from FMI -version.
