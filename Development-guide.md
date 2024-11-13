@@ -160,5 +160,28 @@ http://localhost:3000/mobileannouncements/none
 http://localhost:3000/mobileannouncements/crisis
 ```
 
+## Timeseries url
+
+```
+http://localhost:3000/timeseries
+```
+
+Supports forecast, observations and geolocation only in the format that the app uses.
+
+## Setup (HTTP PUT)
+
+http://localhost:3000/setup/geolocation/:location for changing location. Location can be tikkurila, newyork or singapore.
+http://localhost:3000/setup/forecast/:season for changing summer/winter forecast
+http://localhost:3000/setup/datamode/:mode for changing how timesteps are converted. Mode can be constant or dynamic (default).
+http://localhost:3000/setup/debug/:boolean for debug mode on/off. Debug mode prints requests to console.
+
+## Misc GET endpoints
+
+http://localhost:3000/count request count
+http://localhost:3000/config outputs DynamicConfig
+http://localhost:3000/setup outputs current server settings
+http://localhost:3000/quit quits the server
+http://localhost:3000/error
+
 ## Disclaimer
 - Updates can and will be merged from FMI -version to international versions so any major changes to forked International project can be breaking changes and prevent merging new changes from FMI -version.
