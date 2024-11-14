@@ -132,6 +132,12 @@ if you first define environment variables that command depends.
 
 You can test locally warnings and announcements with mockserver, because live warnings and announcements are not always available.
 
+Git clone the whole repo or checkout mockserver only
+
+```
+
+```
+
 Install
 
 `yarn install`
@@ -190,6 +196,8 @@ http://localhost:3000/setup outputs current server settings
 http://localhost:3000/quit quits the server
 http://localhost:3000/error
 ```
+
+You can use normal browser for GET queries, [CURL](https://curl.se/docs/tutorial.html) in command line for GET/PUT and REST client like [Insomnia](https://insomnia.rest/) in desktop environment.
 
 ## Disclaimer
 - Updates can and will be merged from FMI -version to international versions so any major changes to forked International project can be breaking changes and prevent merging new changes from FMI -version.
