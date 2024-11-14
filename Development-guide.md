@@ -132,10 +132,14 @@ if you first define environment variables that command depends.
 
 You can test locally warnings and announcements with mockserver, because live warnings and announcements are not always available.
 
-Git clone the whole repo or checkout mockserver only
+Git clone the whole repo or checkout main directory and mockserver only if you just need mockserver
 
 ```
-
+git clone --no-checkout https://github.com/fmidev/weather-app
+cd weather-app
+git sparse-checkout init --cone
+git sparse-checkout set . mockserver
+git checkout
 ```
 
 Install yarn if not already installed
