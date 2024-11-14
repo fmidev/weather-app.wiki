@@ -138,7 +138,11 @@ Git clone the whole repo or checkout mockserver only
 
 ```
 
-Install
+Install yarn if not already installed
+
+`npm install --global yarn`
+
+Install packages
 
 `yarn install`
 
