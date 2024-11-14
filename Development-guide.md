@@ -132,6 +132,10 @@ if you first define environment variables that command depends.
 
 You can test locally warnings and announcements with mockserver, because live warnings and announcements are not always available.
 
+Install
+
+`yarn install`
+
 Start mockserver with command
 
 `yarn server`
