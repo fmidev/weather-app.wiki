@@ -170,7 +170,7 @@ http://localhost:3000/mobileannouncements/none
 http://localhost:3000/mobileannouncements/crisis
 ```
 
-## Timeseries url
+### Timeseries url
 
 ```
 http://localhost:3000/timeseries
@@ -178,7 +178,7 @@ http://localhost:3000/timeseries
 
 Supports forecast, observations and geolocation only in the format that the app uses.
 
-## Setup (HTTP PUT)
+### Setup (HTTP PUT)
 
 ```
 http://localhost:3000/setup/geolocation/:location for changing location. Location can be tikkurila, newyork or singapore.
@@ -187,7 +187,7 @@ http://localhost:3000/setup/datamode/:mode for changing how timesteps are conver
 http://localhost:3000/setup/debug/:boolean for debug mode on/off. Debug mode prints requests to console.
 ```
 
-## Misc GET endpoints
+### Misc GET endpoints
 
 ```
 http://localhost:3000/count request count
