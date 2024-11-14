@@ -144,7 +144,7 @@ or
 
 `yarn server:watch`
 
-if you develop `mockserver/server.js` script. In this case install also nodemon with `npm install -g nodemon`.
+if you develop `mockserver/server.mjs` script. In this case install also nodemon with `npm install -g nodemon`.
 
 The script prints IP addresses where server is running. The address with numeric IP works in local network and is usually better for development. Change `defaultConfig.ts` or `widgetConfig.json` to use following urls (or numeric IP ones)
 
