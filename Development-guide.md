@@ -207,5 +207,13 @@ http://localhost:3000/error
 
 You can use normal browser for GET queries, [CURL](https://curl.se/docs/tutorial.html) in command line for GET/PUT and REST client like [Insomnia](https://insomnia.rest/) in desktop environment.
 
+### Using mock server with Android test build
+
+You can use mockserver with Android test build by giving config-endpoint as launch parameter for adb
+
+```
+adb shell am start --es config 'http://localhost:3000/config' -S -D fi.fmi.mobileweather/.MainActivity
+```
+
 ## Disclaimer
 - Updates can and will be merged from FMI -version to international versions so any major changes to forked International project can be breaking changes and prevent merging new changes from FMI -version.
