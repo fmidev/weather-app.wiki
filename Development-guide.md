@@ -171,11 +171,10 @@ http://localhost:3000/warnings/wind
 http://localhost:3000/warnings/sea
 ```
 
-### Announcements urls
+### Announcements url
 
 ```
-http://localhost:3000/mobileannouncements/none
-http://localhost:3000/mobileannouncements/crisis
+http://localhost:3000/mobileannouncements
 ```
 
 ### Timeseries url
@@ -189,9 +188,10 @@ Supports forecast, observations and geolocation only in the format that the app 
 ### Setup (HTTP PUT)
 
 ```
-http://localhost:3000/setup/geolocation/:location for changing location. Location can be tikkurila, newyork or singapore.
+http://localhost:3000/setup/geolocation/:location for changing location. Location can be tikkurila|newyork|singapore.
 http://localhost:3000/setup/forecast/:season for changing summer/winter forecast
 http://localhost:3000/setup/datamode/:mode for changing how timesteps are converted. Mode can be constant or dynamic (default).
+http://localhost:3000/setup/announcement/:announcement for changing announcement. Announcement can be none|crisis|maintenance.
 http://localhost:3000/setup/debug/:boolean for debug mode on/off. Debug mode prints requests to console.
 ```
 
