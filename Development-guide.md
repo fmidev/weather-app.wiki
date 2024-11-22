@@ -215,5 +215,14 @@ You can use mockserver with Android test build by giving config-endpoint as laun
 adb shell am start --es config 'http://localhost:3000/config' -S -D fi.fmi.mobileweather/.MainActivity
 ```
 
+Same in Appium configuration would be
+
+```
+capabilities: {
+  optionalIntentArguments: `--es config 'http://localhost:3000/config)'`, // Android
+  processArguments: {args : ['-myBool', 'true','-myStr', 'string text']}, // iOS
+}
+```
+
 ## Disclaimer
 - Updates can and will be merged from FMI -version to international versions so any major changes to forked International project can be breaking changes and prevent merging new changes from FMI -version.
