@@ -219,8 +219,8 @@ Same in Appium configuration would be
 
 ```
 capabilities: {
-  optionalIntentArguments: `--es config 'http://localhost:3000/config`, // Android
-  processArguments: {args : ['-myBool', 'true','-myStr', 'string text']}, // iOS
+  optionalIntentArguments: `--es config 'http://localhost:3000/config', // Android
+  processArguments: {args : ['-config', 'http://localhost:3000/config']}, // iOS
 }
 ```
 
