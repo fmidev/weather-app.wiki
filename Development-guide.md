@@ -187,7 +187,7 @@ Supports forecast, observations and geolocation only in the format that the app 
 ```
 http://localhost:3000/setup/geolocation/:location for changing location. Location can be tikkurila|newyork|singapore.
 http://localhost:3000/setup/forecast/:season for changing summer/winter forecast
-http://localhost:3000/setup/warning/:type for changing warnins. Type can be none|land|sea|wind.
+http://localhost:3000/setup/warning/:type for changing warnings. Type can be none|land|sea|wind.
 http://localhost:3000/setup/datamode/:mode for changing how timesteps are converted. Mode can be constant or dynamic (default).
 http://localhost:3000/setup/announcement/:announcement for changing announcement. Announcement can be none|crisis|maintenance.
 http://localhost:3000/setup/debug/:boolean for debug mode on/off. Debug mode prints requests to console.
