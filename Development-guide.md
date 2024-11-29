@@ -162,13 +162,10 @@ if you develop `mockserver/server.mjs` script. In this case install also nodemon
 
 The script prints IP addresses where server is running. The address with numeric IP works in local network and is usually better for development. Change `defaultConfig.ts` or `widgetConfig.json` to use following urls (or numeric IP ones)
 
-### Warning urls
+### Warning url
 
 ```
-http://localhost:3000/warnings/none
-http://localhost:3000/warnings/traffic
-http://localhost:3000/warnings/wind
-http://localhost:3000/warnings/sea
+http://localhost:3000/warnings
 ```
 
 ### Announcements url
@@ -190,6 +187,7 @@ Supports forecast, observations and geolocation only in the format that the app 
 ```
 http://localhost:3000/setup/geolocation/:location for changing location. Location can be tikkurila|newyork|singapore.
 http://localhost:3000/setup/forecast/:season for changing summer/winter forecast
+http://localhost:3000/setup/warning/:type for changing warnins. Type can be none|land|sea|wind.
 http://localhost:3000/setup/datamode/:mode for changing how timesteps are converted. Mode can be constant or dynamic (default).
 http://localhost:3000/setup/announcement/:announcement for changing announcement. Announcement can be none|crisis|maintenance.
 http://localhost:3000/setup/debug/:boolean for debug mode on/off. Debug mode prints requests to console.
