@@ -56,7 +56,7 @@ Actual widget UI is generated in `*WidgetProvider` classes. For example `LargeFo
 
 When developing widget UI it is good to notice that some Android UI components and layouts are not available for widget.
 
-Android widgets use WorkManager to schedule widgets. This allows more flexible scheduling that defining update interval in XML.
+Android widgets use WorkManager to schedule widgets. This allows more flexible scheduling that defining update interval in XML that allows min. 30 min update interval.
 
 # WidgetConfig
 
