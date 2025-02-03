@@ -5,7 +5,17 @@
 * Small, medium and large next hours forecast widget
 * Small, medium and large current day warnings widget
 
+iOS 17 or newer is required.
+
 ## Development guide
+
+## Development language
+
+Widgets have been implemented using Swift and SwiftUI. To start development first install pods in iOS-directory
+
+```
+pod install
+```
 
 # Android
 
@@ -13,6 +23,8 @@
 
 * Small (2x1), medium (4x1) and large (4x2) next hours forecast widget. All are resizable.
 * Small (2x2) and medium (4x2) current day warnings widget, 4x2 widget is resizable.
+
+Android 12 or newer is required. Android 12 brings [some improvements](https://developer.android.com/about/versions/12/features/widgets) to widget development. 
 
 ## Development guide
 
