@@ -15,6 +15,20 @@ Widgets have been implemented using Swift and SwiftUI. To start development firs
 pod install
 ```
 
+Open Xcode and project file
+
+```
+ios/MobileWeather.xcworkspace
+```
+
+Widget-folder includes Widget related code. Starting point is the file
+
+```
+Widget/WeatherWidgetBundle.swift
+```
+
+You can run widgets by selecting `WidgetExtension` and then pressing Play-button. You may get SpringBoard error/warning on the first time, but you can ignore it and add widget to simulator or device. Next time it should run without issues.
+
 # Android
 
 ## Widget types
