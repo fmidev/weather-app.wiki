@@ -9,8 +9,6 @@ iOS 17 or newer is required.
 
 ## Development guide
 
-## Development language
-
 Widgets have been implemented using Swift and SwiftUI. To start development first install pods in iOS-directory
 
 ```
@@ -27,4 +25,6 @@ pod install
 Android 12 or newer is required. Android 12 brings [some improvements](https://developer.android.com/about/versions/12/features/widgets) to widget development. 
 
 ## Development guide
+
+Java is used for development.
 
