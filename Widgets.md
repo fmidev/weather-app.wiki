@@ -56,4 +56,6 @@ Actual widget UI is generated in `*WidgetProvider` classes. For example `LargeFo
 
 # WidgetConfig
 
+Widget settings are defined `widgetConfig.json` file that is located in project root. The file is linked to Android and iOS projects and both use same settings. Currently there is no DynamicConfig functionality similar to main app.
+
 
