@@ -29,6 +29,8 @@ Widget/WeatherWidgetBundle.swift
 
 You can run widgets by selecting `WidgetExtension` and then pressing Play-button. You may get SpringBoard error/warning on the first time, but you can ignore it and add widget to simulator or device. Next time it should run without issues.
 
+iOS widget includes settings that can be opened by long pressing widget. You can modify settings UI by selecting `WidgetIntents`.
+
 # Android
 
 ## Widget types
@@ -41,4 +43,7 @@ Android 12 or newer is required. Android 12 brings [some improvements](https://d
 ## Development guide
 
 Java is used for development.
+
+# WidgetConfig
+
 
