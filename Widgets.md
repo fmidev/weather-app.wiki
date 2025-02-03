@@ -42,7 +42,17 @@ Android 12 or newer is required. Android 12 brings [some improvements](https://d
 
 ## Development guide
 
-Java is used for development.
+Java and XML layouts are used to develop Android widgets. You can start development by importing Android project to Android Studio.
+
+Widgets are defined in
+
+```
+res/xml-v31/*_widget_provider_info.xml
+```
+
+files. When user add widgets first some `*ConfigurationActivity` is opened to define location and other settings. For example `LargeForecastWidgetConfigurationActivity.java` is opened when large forecast widget is added to home screen.
+
+Actual widget UI is generated in `*WidgetProvider` classes. For example `LargeForecastWidgetProvider.java` provides UI for large forecast widget.
 
 # WidgetConfig
 
