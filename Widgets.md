@@ -54,7 +54,9 @@ files. When user add widgets first some `*ConfigurationActivity` is opened to de
 
 Actual widget UI is generated in `*WidgetProvider` classes. For example `LargeForecastWidgetProvider.java` provides UI for large forecast widget.
 
-When developing widget UI it is good to notice that all Android UI components and layouts are not available for widget.
+When developing widget UI it is good to notice that some Android UI components and layouts are not available for widget.
+
+Android widgets use WorkManager to schedule widgets. This allows more flexible scheduling that defining update interval in XML.
 
 # WidgetConfig
 
