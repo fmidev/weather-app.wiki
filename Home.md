@@ -12,7 +12,7 @@ FMI Weather app is coded with react-native and it's published for IOS, Android a
 ### Map
 Huawei-version doesn't include map -screen at all because it's unusable.
 ### Widgets
-There are some limitations since widgets are from old app version.
+Versions < 5.0.0 include old Android widgets from previous app, iOS version is missing widgets. Version 5.0.0 includes [new widgets](https://github.com/fmidev/weather-app/wiki/Widgets) for both Android and iOS.
 
 ## Links
 - Android: https://play.google.com/store/apps/details?id=fi.fmi.mobileweather 
