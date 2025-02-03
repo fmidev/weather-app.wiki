@@ -54,6 +54,8 @@ files. When user add widgets first some `*ConfigurationActivity` is opened to de
 
 Actual widget UI is generated in `*WidgetProvider` classes. For example `LargeForecastWidgetProvider.java` provides UI for large forecast widget.
 
+When developing widget UI it is good to notice that all Android UI components and layouts are not available for widget.
+
 # WidgetConfig
 
 Widget settings are defined `widgetConfig.json` file that is located in project root. The file is linked to Android and iOS projects and both use same settings. Currently there is no DynamicConfig functionality similar to main app.
