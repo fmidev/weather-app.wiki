@@ -78,4 +78,4 @@ Please notice that forecast and observation values are presented with different 
 
 ## Alternative UI with weather background images and vertical 10 days forecast
 
-The app version 6.0.0 and later support alternative UI to present forecast information.
+The app version 6.0.0 and later support alternative UI to present forecast information. It has weather background in next hours forecast section and vertical 10 days forecast. The new UI can be enabled by adding `layout: "fmi"` to weather-section in configuration.
