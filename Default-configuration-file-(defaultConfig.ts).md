@@ -100,6 +100,7 @@ These settings are used in Weather -view.
 | useCardinalsForWindDirection | boolean | Are wind directions rounded to cardinals (NW, N, NE...) or is 1 degree accuracy used. |
 | forecast | Object (see below) | Settings for forecasts. |
 | observation | Object (see below) | Settings for observations. |
+| meteorologist | Object (see below) | Settings for meteorologist snapshot (text forecast) |
 
 #### forecast
 | Parameter | Value type | Description |
@@ -132,6 +133,12 @@ These settings are used in Weather -view.
 | --- | --- | --- |
 | FI | String | Producer name for locations on Parameter -country code |
 | default | String | Producer name for other locations which are not defined. |
+
+#### meteorologist
+| Parameter | Value type | Description |
+| --- | --- | --- |
+| url | String | API url where meteorologist snapshot text is fetched |
+| updateInterval | Integer | How often snapshot text is updated |
 
 ### warnings
 | Parameter | Value type | Description |
