@@ -192,7 +192,7 @@ These settings are used in Weather -view.
 | Parameter | Value type | Description |
 | --- | --- | --- |
 | enabled | Boolean | Are news enabled |
-| apiUrl | Object | URL to Warnings backend for each language. Use lang code as key and url as value. |
+| apiUrl | Object | URL to News API for each language. Use lang code as key and url as value. |
 | numberOfNews | Integer | Number of news fetched and displayed |
 | updateInterval | Integer| Update interval in minutes |
 | outdated | Integer | Number of days when news are considered outdated and not displayed for the user. Value 0 means that news doesn't exprire. |
