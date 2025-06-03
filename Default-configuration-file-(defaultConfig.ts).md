@@ -14,6 +14,7 @@ Default configuration is included in the app, but each setting can be overrided 
 | unresolvedGeoIdErrorMessage | Object ( see below) | Object key is language code and value is an Object which defines error message which is shown when fetching forecasts outside service area. |
 | onboardingWizard | Object (see below) | Onboarding wizard -settings. |
 | feedback | Object (see below) | Feedback -settings. |
+| news | Object (see below) | News -settings. |
 
 ### dynamicConfig
 | Parameter | Value type | Description |
@@ -186,3 +187,12 @@ These settings are used in Weather -view.
 | enabled | Boolean | Is feedback enabled |
 | email | string | Email address where feedback is sent |
 | subject | Object | Object key is language code and value is title for feedback email. |
+
+### news
+| Parameter | Value type | Description |
+| --- | --- | --- |
+| enabled | Boolean | Are news enabled |
+| apiUrl | Object | URL to Warnings backend for each language. Use lang code as key and url as value. |
+| numberOfNews | Integer | Number of news fetched and displayed |
+| updateInterval | Integer| Update interval in minutes |
+| outdated | Integer | Number of days when news are considered outdated and not displayed for the user. Value 0 means that news doesn't exprire. |
