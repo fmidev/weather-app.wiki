@@ -96,7 +96,7 @@ Layers is an array which contain Objects for each layer. This layer-object is de
 These settings are used in Weather -view.
 | Parameter | Value type | Description |
 | --- | --- | --- |
-| layout | String | "default" or "fmi", default shows the legacy forecast UI and "fmi" new forecast UI with weather backgrounds  |
+| layout | String | "default" or "fmi", "default" shows the legacy forecast UI and "fmi" new forecast UI with weather backgrounds  |
 | apiUrl | String (url) | URL where timeseries queries are made to. |
 | useCardinalsForWindDirection | boolean | Are wind directions rounded to cardinals (NW, N, NE...) or is 1 degree accuracy used. |
 | forecast | Object (see below) | Settings for forecasts. |
