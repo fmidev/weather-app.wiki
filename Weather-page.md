@@ -75,3 +75,7 @@ _**List**_ shows hourly observation values in list format. List is sideways scro
 ## Forecast and observation value presentation accuracy ##
 
 Please notice that forecast and observation values are presented with different accuracy. Most forecast values are presented as integer value, except rain precipitation amount with 1 decimal. Observations are more accurate and temperature parameters (temperature, Dew point) are presented with 1 decimal accuracy.
+
+## Alternative UI with weather background images and vertical 10 days forecast
+
+The app version 6.0.0 and later support alternative UI to present forecast information.
