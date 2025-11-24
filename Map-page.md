@@ -1,15 +1,19 @@
-UI has three sections: location -section on the top for choosing location (this is shared with Weather -page), map -section in the middle for choosing a layer 
-which is visualized on the map component and time chooser -section in the bottom for animation settings and time selection.
+## Map
 
-## Map -section
-Map section contains a map component, zoom buttons, info-button and layer selection -button.
+![precipitation wms-layer](images/ui/map_wms.jpg)
 
-![image (8)](https://github.com/fmidev/weather-app/assets/19926629/75a7959f-835d-4306-9757-a7e7a80dc4bd)
+Map contains a map component, zoom buttons, info-button and layer selection -button. There are also controls for location selection on the top.
 
-_**Map component**_ is native to used device. So it looks different on IOS and Android for example. Map component can also have limitations and that's why 
-Huawei -device's don't have Map -page at all. Map can be zoomed in/out and panning works too. Chosen location is visualized on the map as a pin.
+_**Map component**_ is native to used device. So it looks different on IOS and Android for example. Map can be zoomed in/out and panning works too. 
+Chosen location is visualized on the map as a pin.
 
-Map section is used to visualise selected map layer in certain time. Map data can be observation data from weather radars or it can be forecast data from a weather model.
+Map section is used to visualise selected map layer in certain time. Map data can be observation data from weather radars or 
+it can be forecast data from a weather model. 
+
+![timeseries wms-layer](images/ui/map_timeseries.jpg)
+
+There is also a Timeseries-type of layer. It loads [timeseries data](https://github.com/fmidev/smartmet-plugin-timeseries)
+for certain locations and visualises them on map for the selected time.
 
 _**Zoom buttons**_ are used to zoom in and out. Pinch zoom works as well.
 
@@ -18,9 +22,9 @@ _**Info-button**_ opens a bottom slider panel which shows information about sele
 _**Layer selection -button**_ opens a bottom slider panel which has options to whether to visualize selected location on the map and options which layer is 
 visualized on the map component. Currently only one layer can be selected at a time. Layer selection closes the slider panel.
 
-## Time chooser -section
-Time chooser -section has controls for starting and stopping animation as well as a time slider which shows available timesteps as well as selected time. Visualized time is selected either with
-animation or manually sliding the timeslider sideways. Section also tells the user is selected (aka visualized) time forecast (future) or an observation 
-(past). Forecast and observations have different data 
-sources. Observations are past and actually measured values. Forecasts are from weather model which can be edited by meteorologists. Start/end times and 
-timesteps depend on chosen layer. On some layers timestep can be 15min and on other layers it can be one hour.
+## Time selector
+Time selector has controls for starting and stopping animation as well as a time slider which shows available timesteps as well as selected time.
+Visualized time is selected either with animation or manually sliding the timeslider sideways. Section also tells the user is selected (aka visualized) 
+time forecast (future) or an observation (past). Forecast and observations have different data sources. Observations are past and actually measured values. 
+Forecasts are from weather model which can be edited by meteorologists. Start/end times and timesteps depend on chosen layer. On some layers timestep can be 
+15min and on other layers it can be one hour.
