@@ -1,20 +1,22 @@
 ## Introduction
-FMI Weather app was redesigned in 2022 because old app had become to end of its lifecycle. Basic design ideas were not to make too big changes to UI while 
-still adding something new.
+### Application
+Application has four main page: map, local weather and warnings. Each of these views are described in this document on their own pages.
 
-FMI Weather app has three main views: map, local weather and warnings. There is also a view for settings etc. Each of these views are described in this document on their own pages.
+[Weather-page](https://github.com/fmidev/weather-app/wiki/Weather-page) shows next 12 hours forecast, 10 days forecast, 5 days warnings summary, meteorologist's weather outlook, day length and moon phase, observations as well as latest weather and science related newsitems.
+
+[Map-page](https://github.com/fmidev/weather-app/wiki/Map-page) has different forecast and observations -animations.
+
+[Warnings-page](https://github.com/fmidev/weather-app/wiki/Warnings-page) shows more detailed information of the next 5 days warnings in currently selected location as well as warnings in whole Finland.
+
+[Other-page](https://github.com/fmidev/weather-app/wiki/Other-page) contains application settings, feedback link and other information about the application.
+
+### Widgets
+[Widgets](https://github.com/fmidev/weather-app/wiki/Widgets) include different sized forecast and warning widgets for Android and IOS.
 
 ## General
 ### Environment
-FMI Weather app is coded with react-native and it's published for IOS, Android and Huawei. App uses FMI's Smartmet Server to get its data. There are also widgets available although they still need to be remade.
-
-## Limitations
-### Map
-Huawei-version doesn't include map -screen at all because it's unusable.
-### Widgets
-Versions < 5.0.0 include old Android widgets from previous app, iOS version is missing widgets. Version 5.0.0 includes [new widgets](https://github.com/fmidev/weather-app/wiki/Widgets) for both Android and iOS.
+FMI Weather app is coded with react-native and is published for IOS and Android. All data is provided by FMI services (Smartmet Server and SmartAlert).
 
 ## Links
 - Android: https://play.google.com/store/apps/details?id=fi.fmi.mobileweather 
-- IOS: not available
-- Huawei: https://appgallery.huawei.com/app/C102322513 (not updated anymore)
+- IOS: https://apps.apple.com/us/app/fmi-weather/id529493426
