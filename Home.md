@@ -1,6 +1,6 @@
 ## Introduction
 ### Application
-Application has four main page: map, local weather and warnings. Each of these views are described in this document on their own pages.
+Application has four pages: map, local weather, warnings and other -pages. Each of these views are described in this document on their own pages.
 
 [Weather-page](https://github.com/fmidev/weather-app/wiki/Weather-page) shows next 12 hours forecast, 10 days forecast, 5 days warnings summary, meteorologist's weather outlook, day length and moon phase, observations as well as latest weather and science related newsitems.
 
