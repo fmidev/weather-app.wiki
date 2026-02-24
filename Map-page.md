@@ -31,6 +31,8 @@ Forecasts are from weather model which can be edited by meteorologists. Start/en
 
 ## Markdown documentation ##
 
+### Configuration
+
 Markdown documentation for map layers can be enabled by adding
 
 ```
@@ -39,7 +41,41 @@ Markdown documentation for map layers can be enabled by adding
     },
 ```
 
-to map-section of DefaultConfig. Otherwise legacy documentation with React Native components is used. `{layer}` variable is map layer name, just `:` characters have to be replaced with `-` character. So for example `map_weatherapp-finland-precipitationObservations5min_en.md` is valid name for markdown documentation file.
+to map-section of DefaultConfig. Otherwise legacy documentation with React Native components is used. `{layer}` variable is map layer name, just `:` characters have to be replaced with `-` character. So for example `map_weatherapp-finland-precipitationObservations5min_en.md` is valid name for markdown documentation file. For timeseries-layer use `timeseries` as layer name.
+
+### Syntax
+
+Markdown document can contain markdown that [react-native-marked](https://github.com/gmsgowtham/react-native-marked) supports. There also some special formatting for legends and icons.
+
+Radar legends can be added with syntax
+
+```
+[radar-legend:#ABF4F4,#3FA9D1,#0765B5,#0539AE,#0C03B2,#4B04ED,#983EE5,#E05FF7](heikkoa|kohtalaista|voimakasta)
+```
+
+Temperature legend can be added with syntax
+
+```
+[temperature-legend]
+```
+
+There are no options.
+
+Named icons that are defined in `Icon.tsx` can be used with syntax `[icon:name]`. For example
+
+```
+[icon:flash1] 0–15 minuuttia vanha salama\
+[icon:flash2] 15–30 minuuttia vanha salama
+```
+
+
+
+
+
+
+
+
+
 
 
 
