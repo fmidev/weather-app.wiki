@@ -11,9 +11,19 @@ import Icon from '@components/common/ScalableIcon';
 
 `AppText` is drop-in replacement for Text component from react-native, but it limits scaling to 200%, because it is usually hard to support bigger scale factors. `ScalableIcon` does same for icons.
 
-There is also `AccessibleTouchableOpacity` component that is drop-in replacement for `TouchableOpacity from react-native. However, it only sets `minHeight` and `maxHeight` to 44 dp so it is often same to use TouchableOpacity.
+There is also `AccessibleTouchableOpacity` component that is drop-in replacement for `TouchableOpacity` from react-native. However, it only sets `minHeight` and `maxHeight` to 44 dp so it is often same to use TouchableOpacity.
 
 ## Functions
+
+These are defined in `src/utils/helpers.ts`, check function parameters from there.
+
+### formatAccessibleTemperature()
+
+Screen readers has often difficulties to read minus character from numbers and often skip it. `formatAccessibleTemperature()` converts `-` character to text so that it is reliably read by screen readers.
+
+### formatAccessibleDateTime()
+
+Converts date and times to screen reader friendly format, for example month numbers to full month names.
 
 ## Other notes
 
