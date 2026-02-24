@@ -45,7 +45,7 @@ to map-section of DefaultConfig. Otherwise legacy documentation with React Nativ
 
 ### Syntax
 
-Markdown document can contain markdown that [react-native-marked](https://github.com/gmsgowtham/react-native-marked) supports. There also some special formatting for legends and icons.
+Markdown document can contain markdown that [react-native-marked](https://github.com/gmsgowtham/react-native-marked) supports. There are also some special tokens for legends and icons that is enabled with custom renderer in `src/components/map/ui/MarkdownRenderer.tsx`.
 
 Radar legends can be added with syntax
 
@@ -61,12 +61,25 @@ Temperature legend can be added with syntax
 
 There are no options.
 
-Named icons that are defined in `Icon.tsx` can be used with syntax `[icon:name]`. For example
+Named icons that are defined in `Icon.tsx` can be used with syntax `[icon:name|width|height]`, width and height are optional. For example
 
 ```
 [icon:flash1] 0–15 minuuttia vanha salama\
 [icon:flash2] 15–30 minuuttia vanha salama
 ```
+
+and
+
+```
+[icon:wind-arrow-0|40|26] Tyyntä 0,1-1 m/s\
+[icon:wind-arrow-1|40|26] Heikkoa tuulta 1-4 m/s\
+[icon:wind-arrow-2|40|26] Kohtalaista tuulta 4-8 m/s\
+[icon:wind-arrow-3|40|30] Navakkaa tuulta 8-14 m/s\
+[icon:wind-arrow-4|40|30] Kovaa tuulta 14-21 m/s\
+[icon:wind-arrow-5|40|40] Myrskyä 21-32 m/s\
+[icon:wind-arrow-6|40|40] Hirmumyrskyä 32 → m/s\
+```
+
 
 
 
