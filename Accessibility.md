@@ -19,7 +19,7 @@ These are defined in `src/utils/helpers.ts`, check function parameters from ther
 
 ### formatAccessibleTemperature()
 
-Screen readers has often difficulties to read minus character from numbers and often skip it. `formatAccessibleTemperature()` converts `-` character to text so that it is reliably read by screen readers.
+Screen readers has often difficulties to read minus character from number and often skip it. `formatAccessibleTemperature()` converts `-` character to text so that it is reliably read by screen readers.
 
 ### formatAccessibleDateTime()
 
