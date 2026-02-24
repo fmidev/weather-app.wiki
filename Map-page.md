@@ -61,7 +61,7 @@ Temperature legend can be added with syntax
 
 There are no options.
 
-Named icons that are defined in `Icon.tsx` can be used with syntax `[icon:name|width|height]`, width and height are optional. For example
+Named icons that are defined in `assets/Icon.tsx` can be used with syntax `[icon:name|width|height]`, width and height are optional. For example
 
 ```
 [icon:flash1] 0–15 minuuttia vanha salama\
