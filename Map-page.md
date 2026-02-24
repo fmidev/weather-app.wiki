@@ -45,7 +45,7 @@ to map-section of DefaultConfig. Otherwise legacy documentation with React Nativ
 
 ### Syntax
 
-Markdown document can contain markdown that [react-native-marked](https://github.com/gmsgowtham/react-native-marked) supports. There are also some special tokens for legends and icons that is enabled with custom renderer in `src/components/map/ui/MarkdownRenderer.tsx`.
+Markdown document can contain markdown that [react-native-marked](https://github.com/gmsgowtham/react-native-marked) supports. There are also some special tokens for legends and icons that are rendered with custom renderer in `src/components/map/ui/MarkdownRenderer.tsx`.
 
 Radar legends can be added with syntax
 
