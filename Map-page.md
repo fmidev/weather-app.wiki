@@ -28,3 +28,20 @@ Visualized time is selected either with animation or manually sliding the timesl
 time forecast (future) or an observation (past). Forecast and observations have different data sources. Observations are past and actually measured values. 
 Forecasts are from weather model which can be edited by meteorologists. Start/end times and timesteps depend on chosen layer. On some layers timestep can be 
 15min and on other layers it can be one hour.
+
+## Markdown documentation ##
+
+Markdown documentation for map layers can be enabled by adding
+
+```
+    infoBottomSheet: {
+      url: 'https://[url]/map_{layer}_{lang}.md',
+    },
+```
+
+to map-section of DefaultConfig. Otherwise legacy documentation with React Native components is used. `{layer}` variable is map layer name, just `:` characters have to be replaced with `-` character. So for example `map_weatherapp-finland-precipitationObservations5min_en.md` is valid name for markdown documentation file.
+
+
+
+
+
