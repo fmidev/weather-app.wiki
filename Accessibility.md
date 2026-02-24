@@ -23,7 +23,7 @@ Screen readers has often difficulties to read minus character from number and of
 
 ### formatAccessibleDate() and formatAccessibleDateTime()
 
-Converts date and times to screen reader friendly format, for example month numbers to full month names.
+Converts dates and times to screen reader friendly format, for example month numbers to full month names.
 
 ## Other notes
 
