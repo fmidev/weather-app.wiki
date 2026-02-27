@@ -238,7 +238,7 @@ pod install
 
 Then make code changes that the upgrade helper shows. When all code changes are applied run the app to verify that everything is OK.
 
-Sometimes you have to update also other packages than suggested by helper, because old version of libraries might be incompatible with new React Native version. If some library is not yet compatible with the latest React Native version you may have to use 1-2 versions older version.
+Sometimes you have to update also other packages than suggested by helper, because old versions of libraries might be incompatible with new React Native version. If some library is not yet compatible with the latest React Native version you may have to use 1-2 versions older version.
 
 ## Disclaimer
 - Updates can and will be merged from FMI -version to international versions so any major changes to forked International project can be breaking changes and prevent merging new changes from FMI -version.
