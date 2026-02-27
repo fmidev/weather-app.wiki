@@ -226,7 +226,9 @@ capabilities: {
 
 React Native should be updated 1-2 times every year to keep project up-to-date. If React Native is not updated for long time then updating gets more difficult because there are more changes to apply. Also compatibility with latest Android and iOS versions may suffer.
 
-To keep updated with React Native changes and changes in ecosystem follow their [blog](https://reactnative.dev/blog). When you have decided to which version you want to update go to [Upgrade helper](https://react-native-community.github.io/upgrade-helper/). Select your current React Native version and version that you want to update. You can use `MobileWeather` as app name and use package name from your app (for example fi.fmi.mobileweather). Then click 'Show me how to upgrade` button and the page will show what changes you need to apply. Create new git branch for update. After that update new packages to `package.json` and then run
+To keep updated with React Native changes and changes in ecosystem follow their [blog](https://reactnative.dev/blog). When you have decided to which version you want to update, go to [Upgrade helper](https://react-native-community.github.io/upgrade-helper/). Select your current React Native version and version that you want to update. You can use `MobileWeather` as app name and use package name from your app (for example fi.fmi.mobileweather). Then click `Show me how to upgrade` button and the page will show what changes you need to apply. 
+
+Start by creating new git branch for update. After that update new packages to `package.json` and run
 
 ```
 yarn install
