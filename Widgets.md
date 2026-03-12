@@ -9,7 +9,7 @@ iOS 17 or newer is required. (valid 5.3.2026)
 
 ## Development guide
 
-Widgets have been implemented using Swift and SwiftUI. Widgets are available in git repo https://github.com/fmidev/weather-app-ios-widgets and if will be automatically included to main project as git submodule if cloned with `--recurse-submodules` option.
+Widgets have been implemented using Swift and SwiftUI. Widgets are available in git repo https://github.com/fmidev/weather-app-ios-widgets and it will be automatically included to main project as git submodule if cloned with `--recurse-submodules` option.
 
 To start development first install pods in iOS-directory
 
@@ -46,7 +46,7 @@ Android 12 or newer is required (valid 5.3.2026). Android 12 brings [some improv
 
 Java and XML layouts are used to develop Android widgets. You can start development by importing Android project to Android Studio.
 
-Widgets are available in git repo https://github.com/fmidev/weather-app-android-widgets and if will be automatically included to main project as git submodule if cloned with `--recurse-submodules` option. The directory is `android/widgets`.
+Widgets are available in git repo https://github.com/fmidev/weather-app-android-widgets and it will be automatically included to main project as git submodule if cloned with `--recurse-submodules` option. The directory is `android/widgets`.
 
 Widgets are defined in
 
