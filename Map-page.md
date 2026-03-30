@@ -47,10 +47,10 @@ to map-section of DefaultConfig. Otherwise legacy documentation with React Nativ
 
 Markdown document can contain markdown that [react-native-marked](https://github.com/gmsgowtham/react-native-marked) supports. There are also some special tokens for legends and icons that are rendered with custom renderer in `src/components/map/ui/MarkdownRenderer.tsx`.
 
-Radar legends can be added with syntax
+Legends can be added with syntax
 
 ```
-[radar-legend:#ABF4F4,#3FA9D1,#0765B5,#0539AE,#0C03B2,#4B04ED,#983EE5,#E05FF7](heikkoa|kohtalaista|voimakasta)
+[legend:#ABF4F4,#3FA9D1,#0765B5,#0539AE,#0C03B2,#4B04ED,#983EE5,#E05FF7](heikkoa|kohtalaista|voimakasta)
 ```
 
 Temperature legend can be added with syntax
@@ -59,7 +59,7 @@ Temperature legend can be added with syntax
 [temperature-legend]
 ```
 
-There are no options.
+There are no options. Temperature legend colors are defined in the app and can't be changed in markdown.
 
 Named icons that are defined in `assets/Icon.tsx` can be used with syntax `[icon:name|width|height]`, width and height are optional. For example
 
