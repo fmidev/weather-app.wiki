@@ -2,19 +2,19 @@
 Default configuration is included in the app, but most settings can be overrided by dynamic configuration file somewhere in internet.
 
 | Parameter | Value type | Description | DynamicConfig override
-| --- | --- | --- |
-| dynamicConfig | Object (see below) | Dynamic config settings. | No
-| location | Object (see below) | Default location settings. | Yes
-| map | Object (see below) | Map -view settings. | Yes
-| weather | Object (see below) | Weather -view settings. | Yes
-| warnings | Object (see below) | Warnings -view settings. | Yes
-| settings | Object (see below) | Settings -view settings. | Partly
-| announcements | Object (see below) | Application announcements -settings. | Yes
-| socialMediaLinks | Object (see below) | Social media -settings. | Yes
-| unresolvedGeoIdErrorMessage | Object ( see below) | Object key is language code and value is an Object which defines error message which is shown when fetching forecasts outside service area. |
-| onboardingWizard | Object (see below) | Onboarding wizard -settings. | Yes
-| feedback | Object (see below) | Feedback -settings. | Yes
-| news | Object (see below) | News -settings. | Yes
+| --- | --- | --- | --- |
+| dynamicConfig | Object (see below) | Dynamic config settings. | No |
+| location | Object (see below) | Default location settings. | Yes |
+| map | Object (see below) | Map -view settings. | Yes |
+| weather | Object (see below) | Weather -view settings. | Yes |
+| warnings | Object (see below) | Warnings -view settings. | Yes |
+| settings | Object (see below) | Settings -view settings. | Partly |
+| announcements | Object (see below) | Application announcements -settings. | Yes |
+| socialMediaLinks | Object (see below) | Social media -settings. | Yes |
+| unresolvedGeoIdErrorMessage | Object ( see below) | Object key is language code and value is an Object which defines error message which is shown when fetching forecasts outside service area. | Yes |
+| onboardingWizard | Object (see below) | Onboarding wizard -settings. | Yes |
+| feedback | Object (see below) | Feedback -settings. | Yes |
+| news | Object (see below) | News -settings. | Yes |
 
 ### dynamicConfig
 | Parameter | Value type | Description |
