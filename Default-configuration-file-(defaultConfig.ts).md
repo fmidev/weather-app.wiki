@@ -12,7 +12,7 @@ Default configuration is included in the app, but most settings can be overrided
 | announcements | Object (see below) | Application announcements -settings. | Yes |
 | socialMediaLinks | Object (see below) | Social media -settings. | Yes |
 | unresolvedGeoIdErrorMessage | Object ( see below) | Object key is language code and value is an Object which defines error message which is shown when fetching forecasts outside service area. | Yes |
-| onboardingWizard | Object (see below) | Onboarding wizard -settings. | Yes |
+| onboardingWizard | Object (see below) | Onboarding wizard -settings. | No |
 | feedback | Object (see below) | Feedback -settings. | Yes |
 | news | Object (see below) | News -settings. | Yes |
 
@@ -26,11 +26,13 @@ Default configuration is included in the app, but most settings can be overrided
 ### location
 | Parameter | Value type | Description |
 | --- | --- | --- |
+| source | 'smartmet' or 'json' | geolocation source, Smartmet Server or json files from assets |
 | default | Object (see below) | Settings for the default location where user is located to when opening application. |
 | apiUrl | String (url) | Location where search queries are made to. Autocomplete or similar. |
 | keyword | String | Keyword which is used in FMI's Smartmet Server queries. |
 | maxRecent | Integer | How many recent locations are shown in app's search history. |
 | maxFavorite | Integer | How many favorite locations user can save. |
+| maxDistance | Integer | How distant geolocation name can be used for location instead of showing coordinates |
 
 #### default
 | Parameter | Value type | Description |
