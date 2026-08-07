@@ -15,6 +15,7 @@ Default configuration is included in the app, but most settings can be overrided
 | onboardingWizard | Object (see below) | Onboarding wizard -settings. | No |
 | feedback | Object (see below) | Feedback -settings. | Yes |
 | news | Object (see below) | News -settings. | Yes |
+| analytics | Object (see below) | Analytics -settings | Yes |
 
 ### dynamicConfig
 | Parameter | Value type | Description |
