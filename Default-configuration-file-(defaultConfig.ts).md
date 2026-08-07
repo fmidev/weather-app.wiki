@@ -33,6 +33,7 @@ Default configuration is included in the app, but most settings can be overrided
 | maxRecent | Integer | How many recent locations are shown in app's search history. |
 | maxFavorite | Integer | How many favorite locations user can save. |
 | maxDistance | Integer | How distant geolocation name can be used for location instead of showing coordinates |
+| useInKeyword | Boolean | Returns only keyword locations for coordinates, by default locations having configured features are returned. Default false. |
 
 #### default
 | Parameter | Value type | Description |
