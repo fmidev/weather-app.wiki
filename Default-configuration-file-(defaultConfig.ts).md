@@ -8,7 +8,7 @@ Default configuration is included in the app, but most settings can be overrided
 | map | Object (see below) | Map -view settings. | Yes |
 | weather | Object (see below) | Weather -view settings. | Yes |
 | warnings | Object (see below) | Warnings -view settings. | Yes |
-| settings | Object (see below) | Settings -view settings. | Partly |
+| settings | Object (see below) | Settings -view settings. | Partly, not for `dateTime` |
 | announcements | Object (see below) | Application announcements -settings. | Yes |
 | socialMediaLinks | Object (see below) | Social media -settings. | Yes |
 | unresolvedGeoIdErrorMessage | Object ( see below) | Object key is language code and value is an Object which defines error message which is shown when fetching forecasts outside service area. | Yes |
@@ -160,7 +160,9 @@ These settings are used in Weather -view.
 | languages | Array | Array of language code Strings |
 | units | Object | Object which units (String "m/s" for example) are used for temperature, precipitation, wind and pressure. |
 | clockType | Integer | 24 or 12 hour clock |
+| dateTime | Object | Language specific localization for date and time formats. DynamicConfig override not possible. |
 | themes | Object | Object for enabling light and dark -themes. Key light/dark and value Boolean. |
+| markdown | Object | Object with keys `termsOfUse`, `aboutTheApplication` and `accessibility`. Used to enable markdown documentation for the specific UI. |
 
 ### announcements
 | Parameter | Value type | Description |
