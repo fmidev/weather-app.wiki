@@ -53,6 +53,7 @@ These settings are used in Map -view.
 | updateInterval | Integer | How often (in minutes) map data is being refetched. |
 | sources | Object (see below) | Data layer data source settings. |
 | layers | Array (see below) | Settings for each data layer. |
+| infoBottomSheet | Object | Object containing `url` attribute for markdown file on the internet. Markdown should contain documentation for specific layer. |
 
 #### sources
 | Parameter | Value type | Description |
