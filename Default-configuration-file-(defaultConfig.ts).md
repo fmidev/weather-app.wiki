@@ -211,3 +211,10 @@ These settings are used in Weather -view.
 | numberOfNews | Integer | Number of news fetched and displayed |
 | updateInterval | Integer| Update interval in minutes |
 | outdated | Integer | Number of days when news are considered outdated and not displayed for the user. Value 0 means that news doesn't exprire. |
+
+### analytics
+| Parameter | Value type | Description |
+| --- | --- | --- |
+| enabled | Boolean | Are analytics enabled |
+| siteId | Object | language specific site ids, for example `fi: 22` |
+| url | String | Matomo endpoint url |
