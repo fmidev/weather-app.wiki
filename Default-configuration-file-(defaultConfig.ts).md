@@ -216,5 +216,5 @@ These settings are used in Weather -view.
 | Parameter | Value type | Description |
 | --- | --- | --- |
 | enabled | Boolean | Are analytics enabled |
-| siteId | Object | language specific site ids, for example `fi: 22` |
+| siteId | Object | Language specific site ids, for example `fi: 22` |
 | url | String | Matomo endpoint url |
