@@ -162,7 +162,7 @@ These settings are used in Weather -view.
 | clockType | Integer | 24 or 12 hour clock |
 | dateTime | Object | Language specific localization for date and time formats. DynamicConfig override not possible. |
 | themes | Object | Object for enabling light and dark -themes. Key light/dark and value Boolean. |
-| markdown | Object | Object with keys `termsOfUse`, `aboutTheApplication` and `accessibility`. Used to enable markdown documentation for the specific UI. |
+| markdown | Object | Object with keys `termsOfUse`, `aboutTheApplication`, `accessibility` and Boolean values for keys. Used to enable markdown documentation for the specific UI. |
 
 ### announcements
 | Parameter | Value type | Description |
