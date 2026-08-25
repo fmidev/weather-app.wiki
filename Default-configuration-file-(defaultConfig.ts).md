@@ -71,7 +71,8 @@ Layers is an array which contain Objects for each layer. This layer-object is de
 | sources | Array (see below) | Datasource settings for observations and forecasts. |
 | times | Object (see below) | Layer's time settings. |
 | tileSize | Integer or Object (see below)  | Tilesize in pixels. |
-| tileFormat | String | Image format for tiles, usually png or webp. |
+| tileFormat | String | Image format for tiles, usually png, webp or pbf. |
+| mvt | Object (see below) | Vector tile settings. |
 
 ##### sources
 | Parameter | Value type | Description |
@@ -96,6 +97,17 @@ Layers is an array which contain Objects for each layer. This layer-object is de
 | --- | --- | --- |
 | android | Integer | tileSize in pixels for Android, prefer 256. |
 | ios | Integer | tileSize in pixels for iOS, prefer 1024 (smaller sizes seem to cause flickering in animation). |
+
+##### mvt
+
+| Parameter | Value type | Description |
+| --- | --- | --- |
+| value | String | Name of the feature that is used to display values over the map |
+| valueAccuracy | Integer | Accuracy of the value, for example 0 means rounding to integer value |
+| windDirection | String | Name of the feature that is used to display wind arrows over the map |
+| windDirectionFix | Integer | Allows to fix wind arrow rotation for non-standard wind arrow images |
+| style | Boolean | Should download mapbox styles or not, false disables mapbox styles. Some layers may not have any styles. |
+| maxZoom | Integer | Limits vector tiles for certain zoom level, useful if there is no benefit to download tiles for deeper zoom levels. |
 
 ### weather
 These settings are used in Weather -view.
