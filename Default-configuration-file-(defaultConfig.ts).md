@@ -103,7 +103,7 @@ Layers is an array which contain Objects for each layer. This layer-object is de
 | Parameter | Value type | Description |
 | --- | --- | --- |
 | value | String | Name of the feature that is used to display values over the map |
-| valueAccuracy | Integer | Accuracy of the value, for example 0 means rounding to integer value |
+| precision| Integer | Precision of the value, for example 0 means rounding to integer value |
 | windDirection | String | Name of the feature that is used to display wind arrows over the map |
 | windDirectionFix | Integer | Allows to fix wind arrow rotation for non-standard wind arrow images |
 | style | Boolean | Should download mapbox styles or not, false disables mapbox styles. Some layers may not have any styles. |
